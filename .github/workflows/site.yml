@@ -8,7 +8,7 @@ concurrency:
   cancel-in-progress: false
 env:
   # "sha256" printed by npm run package:site
-  SITE_SHA256: REPLACE_WITH_REVIEWED_SHA256
+  SITE_SHA256: 4945baedcd0707728c2f6221efa0ecfe69e95b916e8f6f86c921ab0067ae1cbf
 jobs:
   publish:
     runs-on: ubuntu-latest
