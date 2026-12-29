@@ -1,1 +1,0 @@
-import{Jn as e,Xt as i}from"./index-BpnaWrk3.js";import{a,n,t}from"./motion-helpers-CmjJBtQw.js";import{n as r}from"./MotionLab-Kd7EMV6a.js";var o=i();function s({settings:i=r,playing:s=!0,compact:c=!1}){let l=a(i,s);return o.jsx(t,{state:l,compact:c,children:o.jsx(`div`,{className:`nf-mask-reveal`,children:o.jsx(n,{title:e(`Uncover an idea`)})})})}export{s as default};

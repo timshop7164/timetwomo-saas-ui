@@ -1,1 +1,0 @@
-import{a,n,t}from"./motion-helpers-CmjJBtQw.js";import{n as r}from"./MotionLab-Kd7EMV6a.js";import{Xt as i}from"./index-BpnaWrk3.js";var e=i();function o({settings:i=r,playing:o=!0,compact:s=!1}){let c=a(i,o);return e.jsx(t,{state:c,compact:s,children:e.jsx(`div`,{className:`nf-scale`,children:e.jsx(n,{})})})}export{o as default};
