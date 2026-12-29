@@ -3,7 +3,7 @@
 Public distribution repository for the npm package [`@timetwomo/saas-ui-mcp`](https://www.npmjs.com/package/@timetwomo/saas-ui-mcp).
 
 - Registry: https://timshop7164.github.io/timetwomo-saas-ui/
-- Gallery: https://timshop7164.github.io/timetwomo-saas-ui/gallery/ (English: `gallery/en/`)
+- Gallery: not published. It will be released with the official launch.
 
 ```sh
 npx @timetwomo/saas-ui-mcp@0.1.0-beta.4 add sidebar-layout
