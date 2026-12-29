@@ -1,0 +1,1302 @@
+{
+  "name": "saas-ui-lab",
+  "version": "1.9.0",
+  "generatedAt": "2026-12-28",
+  "counts": {
+    "blocks": 20,
+    "ui": 46,
+    "examples": 108,
+    "lessons": 48,
+    "motions": 80,
+    "catalogEntries": 302,
+    "shadcnRegistryItems": 37,
+    "icons": {
+      "lucide": 1767,
+      "tabler": 5203
+    }
+  },
+  "stack": {
+    "node": ">=22.13.0",
+    "dependencies": {
+      "class-variance-authority": "0.7.1",
+      "clsx": "2.1.1",
+      "cmdk": "1.1.1",
+      "date-fns": "4.4.0",
+      "lucide-react": "1.31.0",
+      "motion": "14.9.1",
+      "radix-ui": "1.6.7",
+      "react": "19.2.6",
+      "react-day-picker": "10.0.2",
+      "react-dom": "19.2.6",
+      "sonner": "2.0.8",
+      "tailwind-merge": "3.6.0",
+      "vaul": "1.1.2"
+    },
+    "devDependencies": {
+      "@playwright/test": "1.64.1",
+      "@tabler/icons": "3.50.0",
+      "@tailwindcss/postcss": "4.2.1",
+      "@types/node": "22.19.19",
+      "@types/react": "19.2.14",
+      "@types/react-dom": "19.2.3",
+      "@vitejs/plugin-react": "6.0.2",
+      "ajv": "8.20.0",
+      "fflate": "0.8.3",
+      "prettier": "3.9.10",
+      "shadcn": "4.24.1",
+      "tailwindcss": "4.2.1",
+      "typescript": "5.9.3",
+      "vite": "8.4.6",
+      "@modelcontextprotocol/sdk": "1.32.2"
+    }
+  },
+  "cli": {
+    "available": true,
+    "package": "@timetwomo/saas-ui-mcp",
+    "version": "0.1.0-beta.4",
+    "bin": "timetwomo-saas-ui",
+    "commands": [
+      "init",
+      "list",
+      "add",
+      "update",
+      "apply-bundle"
+    ]
+  },
+  "mcp": {
+    "available": true,
+    "package": "@timetwomo/saas-ui-mcp",
+    "version": "0.1.0-beta.4",
+    "bin": "saas-ui-mcp",
+    "access": "read-only",
+    "tools": [
+      "list_blocks",
+      "get_block",
+      "get_block_source",
+      "get_block_usage",
+      "get_block_api",
+      "get_theme",
+      "list_items"
+    ]
+  },
+  "items": {
+    "blocks": [
+      {
+        "id": "sidebar-layout",
+        "title": "사이드바 레이아웃"
+      },
+      {
+        "id": "login-form",
+        "title": "로그인 폼"
+      },
+      {
+        "id": "project-list",
+        "title": "프로젝트 목록"
+      },
+      {
+        "id": "overview-dashboard",
+        "title": "대시보드"
+      },
+      {
+        "id": "customer-manager",
+        "title": "고객 관리"
+      },
+      {
+        "id": "profile-settings",
+        "title": "프로필 설정"
+      },
+      {
+        "id": "team-management",
+        "title": "팀원·권한 관리"
+      },
+      {
+        "id": "onboarding-flow",
+        "title": "온보딩"
+      },
+      {
+        "id": "workspace-settings",
+        "title": "통합 설정"
+      },
+      {
+        "id": "file-manager",
+        "title": "파일 관리"
+      },
+      {
+        "id": "data-query-workbench",
+        "title": "상세 조회·결과 테이블"
+      },
+      {
+        "id": "subscription-billing",
+        "title": "구독·결제 관리"
+      },
+      {
+        "id": "account-access",
+        "title": "회원가입·계정 복구"
+      },
+      {
+        "id": "notification-center",
+        "title": "알림 센터"
+      },
+      {
+        "id": "analytics-report",
+        "title": "분석 리포트"
+      },
+      {
+        "id": "data-import",
+        "title": "데이터 가져오기"
+      },
+      {
+        "id": "content-manager",
+        "title": "콘텐츠 목록"
+      },
+      {
+        "id": "content-editor",
+        "title": "콘텐츠 편집·발행"
+      },
+      {
+        "id": "server-monitor",
+        "title": "서버 모니터링"
+      },
+      {
+        "id": "log-viewer",
+        "title": "로그 뷰어"
+      }
+    ],
+    "ui": [
+      {
+        "id": "input-group",
+        "title": "input-group"
+      },
+      {
+        "id": "button-group",
+        "title": "button-group"
+      },
+      {
+        "id": "slider",
+        "title": "slider"
+      },
+      {
+        "id": "toggle",
+        "title": "toggle"
+      },
+      {
+        "id": "toggle-group",
+        "title": "toggle-group"
+      },
+      {
+        "id": "field",
+        "title": "field"
+      },
+      {
+        "id": "form-feedback",
+        "title": "form-feedback"
+      },
+      {
+        "id": "textarea",
+        "title": "Textarea"
+      },
+      {
+        "id": "search-select",
+        "title": "Search Select"
+      },
+      {
+        "id": "notification-toaster",
+        "title": "Notification Toaster"
+      },
+      {
+        "id": "content-state",
+        "title": "Content State"
+      },
+      {
+        "id": "number-input",
+        "title": "Number & Currency Input"
+      },
+      {
+        "id": "pagination",
+        "title": "Pagination"
+      },
+      {
+        "id": "breadcrumb",
+        "title": "Breadcrumb"
+      },
+      {
+        "id": "spinner",
+        "title": "Spinner"
+      },
+      {
+        "id": "saas-ui-theme",
+        "title": "공통 디자인 테마"
+      },
+      {
+        "id": "saas-ui-tokens",
+        "title": "블록 보조 토큰"
+      },
+      {
+        "id": "accordion",
+        "title": "아코디언"
+      },
+      {
+        "id": "alert-dialog",
+        "title": "확인 대화상자"
+      },
+      {
+        "id": "alert",
+        "title": "안내 메시지"
+      },
+      {
+        "id": "avatar",
+        "title": "사용자 아바타"
+      },
+      {
+        "id": "badge",
+        "title": "상태 배지"
+      },
+      {
+        "id": "button",
+        "title": "버튼"
+      },
+      {
+        "id": "calendar",
+        "title": "달력·날짜 선택"
+      },
+      {
+        "id": "card",
+        "title": "카드"
+      },
+      {
+        "id": "checkbox",
+        "title": "체크박스"
+      },
+      {
+        "id": "collapsible",
+        "title": "접기·펼치기"
+      },
+      {
+        "id": "command",
+        "title": "명령 검색"
+      },
+      {
+        "id": "dialog",
+        "title": "대화상자·팝업"
+      },
+      {
+        "id": "drawer",
+        "title": "하단 드로어"
+      },
+      {
+        "id": "dropdown-menu",
+        "title": "드롭다운 메뉴"
+      },
+      {
+        "id": "input",
+        "title": "입력창"
+      },
+      {
+        "id": "label",
+        "title": "라벨"
+      },
+      {
+        "id": "popover",
+        "title": "팝오버"
+      },
+      {
+        "id": "progress",
+        "title": "진행률"
+      },
+      {
+        "id": "radio-group",
+        "title": "라디오"
+      },
+      {
+        "id": "select",
+        "title": "셀렉트"
+      },
+      {
+        "id": "separator",
+        "title": "구분선"
+      },
+      {
+        "id": "sheet",
+        "title": "측면 패널"
+      },
+      {
+        "id": "sidebar",
+        "title": "사이드바 메뉴"
+      },
+      {
+        "id": "skeleton",
+        "title": "로딩 자리 표시"
+      },
+      {
+        "id": "switch",
+        "title": "스위치"
+      },
+      {
+        "id": "table",
+        "title": "테이블·표"
+      },
+      {
+        "id": "tabs",
+        "title": "탭"
+      },
+      {
+        "id": "tooltip",
+        "title": "툴팁"
+      },
+      {
+        "id": "ui-utils",
+        "title": "Shared cn utility"
+      }
+    ],
+    "examples": [
+      {
+        "id": "example-buttons-0",
+        "title": "버튼 · 기본"
+      },
+      {
+        "id": "example-buttons-1",
+        "title": "버튼 · 보조"
+      },
+      {
+        "id": "example-buttons-2",
+        "title": "버튼 · 아웃라인"
+      },
+      {
+        "id": "example-buttons-3",
+        "title": "버튼 · 고스트"
+      },
+      {
+        "id": "example-buttons-4",
+        "title": "버튼 · 링크"
+      },
+      {
+        "id": "example-buttons-5",
+        "title": "버튼 · 위험"
+      },
+      {
+        "id": "example-forms-0",
+        "title": "폼 · 워크스페이스"
+      },
+      {
+        "id": "example-forms-1",
+        "title": "폼 · 팀 초대"
+      },
+      {
+        "id": "example-forms-2",
+        "title": "폼 · 로그인"
+      },
+      {
+        "id": "example-tables-0",
+        "title": "테이블 · 팀 멤버"
+      },
+      {
+        "id": "example-tables-1",
+        "title": "테이블 · 결제 내역"
+      },
+      {
+        "id": "example-tables-2",
+        "title": "테이블 · 프로젝트"
+      },
+      {
+        "id": "example-tables-3",
+        "title": "테이블 · 헤더 고정"
+      },
+      {
+        "id": "example-tables-4",
+        "title": "테이블 · 다열·가로 스크롤"
+      },
+      {
+        "id": "example-dashboards-0",
+        "title": "대시보드 · 매출"
+      },
+      {
+        "id": "example-dashboards-1",
+        "title": "대시보드 · 유입"
+      },
+      {
+        "id": "example-dashboards-2",
+        "title": "대시보드 · 활동"
+      },
+      {
+        "id": "example-navigation-0",
+        "title": "메뉴·탐색 · 접이식 사이드바"
+      },
+      {
+        "id": "example-navigation-1",
+        "title": "메뉴·탐색 · 상단 메뉴"
+      },
+      {
+        "id": "example-navigation-2",
+        "title": "메뉴·탐색 · 탭 탐색"
+      },
+      {
+        "id": "example-navigation-3",
+        "title": "메뉴·탐색 · 명령 검색"
+      },
+      {
+        "id": "example-navigation-4",
+        "title": "메뉴·탐색 · 페이지 탐색"
+      },
+      {
+        "id": "example-feedback-0",
+        "title": "알림·팝업 · 알림 메시지"
+      },
+      {
+        "id": "example-feedback-1",
+        "title": "알림·팝업 · 확인 팝업"
+      },
+      {
+        "id": "example-feedback-2",
+        "title": "알림·팝업 · 알림 센터"
+      },
+      {
+        "id": "example-feedback-3",
+        "title": "알림·팝업 · 비어 있는 화면"
+      },
+      {
+        "id": "example-feedback-4",
+        "title": "알림·팝업 · 로딩·오류"
+      },
+      {
+        "id": "example-auth-0",
+        "title": "인증 · 이메일 로그인"
+      },
+      {
+        "id": "example-auth-1",
+        "title": "인증 · 회원가입"
+      },
+      {
+        "id": "example-auth-2",
+        "title": "인증 · 비밀번호 재설정"
+      },
+      {
+        "id": "example-auth-3",
+        "title": "인증 · 인증 코드"
+      },
+      {
+        "id": "example-auth-4",
+        "title": "인증 · 소셜 로그인"
+      },
+      {
+        "id": "example-onboarding-0",
+        "title": "온보딩 · 시작 체크리스트"
+      },
+      {
+        "id": "example-onboarding-1",
+        "title": "온보딩 · 단계별 설정"
+      },
+      {
+        "id": "example-onboarding-2",
+        "title": "온보딩 · 워크스페이스 선택"
+      },
+      {
+        "id": "example-onboarding-3",
+        "title": "온보딩 · 관심사 선택"
+      },
+      {
+        "id": "example-onboarding-4",
+        "title": "온보딩 · 완료 화면"
+      },
+      {
+        "id": "example-settings-0",
+        "title": "계정·팀 설정 · 프로필"
+      },
+      {
+        "id": "example-settings-1",
+        "title": "계정·팀 설정 · 알림 설정"
+      },
+      {
+        "id": "example-settings-2",
+        "title": "계정·팀 설정 · 팀 멤버"
+      },
+      {
+        "id": "example-settings-3",
+        "title": "계정·팀 설정 · 역할·권한"
+      },
+      {
+        "id": "example-settings-4",
+        "title": "계정·팀 설정 · 화면 설정"
+      },
+      {
+        "id": "example-billing-0",
+        "title": "요금·결제 · 요금제 비교"
+      },
+      {
+        "id": "example-billing-1",
+        "title": "요금·결제 · 플랜 변경"
+      },
+      {
+        "id": "example-billing-2",
+        "title": "요금·결제 · 사용량"
+      },
+      {
+        "id": "example-billing-3",
+        "title": "요금·결제 · 청구 내역"
+      },
+      {
+        "id": "example-billing-4",
+        "title": "요금·결제 · 결제 수단"
+      },
+      {
+        "id": "example-selection-0",
+        "title": "선택 입력 · 단일 선택"
+      },
+      {
+        "id": "example-selection-1",
+        "title": "선택 입력 · 검색 선택"
+      },
+      {
+        "id": "example-selection-2",
+        "title": "선택 입력 · 다중 선택"
+      },
+      {
+        "id": "example-selection-3",
+        "title": "선택 입력 · 결과 없음"
+      },
+      {
+        "id": "example-dates-0",
+        "title": "날짜·기간 · 날짜 선택"
+      },
+      {
+        "id": "example-dates-1",
+        "title": "날짜·기간 · 기간 선택"
+      },
+      {
+        "id": "example-dates-2",
+        "title": "날짜·기간 · 선택 제한"
+      },
+      {
+        "id": "example-dates-3",
+        "title": "날짜·기간 · 빠른 기간"
+      },
+      {
+        "id": "example-panels-0",
+        "title": "시트·드로어 · 상세 시트"
+      },
+      {
+        "id": "example-panels-1",
+        "title": "시트·드로어 · 편집 시트"
+      },
+      {
+        "id": "example-panels-2",
+        "title": "시트·드로어 · 필터 시트"
+      },
+      {
+        "id": "example-panels-3",
+        "title": "시트·드로어 · 모바일 드로어"
+      },
+      {
+        "id": "example-help-0",
+        "title": "툴팁·팝오버 · 툴팁"
+      },
+      {
+        "id": "example-help-1",
+        "title": "툴팁·팝오버 · 지표 설명"
+      },
+      {
+        "id": "example-help-2",
+        "title": "툴팁·팝오버 · 빠른 설정"
+      },
+      {
+        "id": "example-help-3",
+        "title": "툴팁·팝오버 · 팀원 카드"
+      },
+      {
+        "id": "example-accordion-0",
+        "title": "아코디언 · 단일 펼침"
+      },
+      {
+        "id": "example-accordion-1",
+        "title": "아코디언 · 여러 항목"
+      },
+      {
+        "id": "example-accordion-2",
+        "title": "아코디언 · 기본 펼침"
+      },
+      {
+        "id": "example-accordion-3",
+        "title": "아코디언 · 설정 그룹"
+      },
+      {
+        "id": "example-uploads-0",
+        "title": "파일 업로드 · 단일 파일"
+      },
+      {
+        "id": "example-uploads-1",
+        "title": "파일 업로드 · 여러 파일"
+      },
+      {
+        "id": "example-uploads-2",
+        "title": "파일 업로드 · 이미지 미리보기"
+      },
+      {
+        "id": "example-uploads-3",
+        "title": "파일 업로드 · 오류 상태"
+      },
+      {
+        "id": "example-layouts-0",
+        "title": "레이아웃 · 좌측 사이드바형"
+      },
+      {
+        "id": "example-layouts-1",
+        "title": "레이아웃 · 상단 메뉴형"
+      },
+      {
+        "id": "example-layouts-2",
+        "title": "레이아웃 · 아이콘 메뉴 + 보조 메뉴형"
+      },
+      {
+        "id": "example-layouts-3",
+        "title": "레이아웃 · 목록 + 상세형"
+      },
+      {
+        "id": "example-layouts-4",
+        "title": "레이아웃 · 중앙 집중형"
+      },
+      {
+        "id": "example-layouts-5",
+        "title": "레이아웃 · 좌우 분할형"
+      },
+      {
+        "id": "example-workflows-0",
+        "title": "제품 화면 · 프로젝트 관리"
+      },
+      {
+        "id": "example-workflows-1",
+        "title": "제품 화면 · 고객 관리"
+      },
+      {
+        "id": "example-workflows-2",
+        "title": "제품 화면 · 팀 워크스페이스"
+      },
+      {
+        "id": "example-workflows-3",
+        "title": "제품 화면 · 상세 조회·결과 테이블"
+      },
+      {
+        "id": "example-input-groups-0",
+        "title": "입력 그룹 · 검색과 지우기"
+      },
+      {
+        "id": "example-input-groups-1",
+        "title": "입력 그룹 · 비밀번호 보기"
+      },
+      {
+        "id": "example-input-groups-2",
+        "title": "입력 그룹 · 메모와 글자 수"
+      },
+      {
+        "id": "example-button-groups-0",
+        "title": "버튼 그룹 · 페이지 이동"
+      },
+      {
+        "id": "example-button-groups-1",
+        "title": "버튼 그룹 · 세로 확대·축소"
+      },
+      {
+        "id": "example-button-groups-2",
+        "title": "버튼 그룹 · 분할 저장 메뉴"
+      },
+      {
+        "id": "example-sliders-0",
+        "title": "슬라이더 · 단일 값"
+      },
+      {
+        "id": "example-sliders-1",
+        "title": "슬라이더 · 범위 선택"
+      },
+      {
+        "id": "example-sliders-2",
+        "title": "슬라이더 · 세로·잠금"
+      },
+      {
+        "id": "example-toggle-groups-0",
+        "title": "토글 그룹 · 단일 선택"
+      },
+      {
+        "id": "example-toggle-groups-1",
+        "title": "토글 그룹 · 여러 서식"
+      },
+      {
+        "id": "example-toggle-groups-2",
+        "title": "토글 그룹 · 세로·비활성"
+      },
+      {
+        "id": "example-form-feedback-0",
+        "title": "폼 검증·알림 · 필드 검증"
+      },
+      {
+        "id": "example-form-feedback-1",
+        "title": "폼 검증·알림 · 저장 실패·재시도"
+      },
+      {
+        "id": "example-form-feedback-2",
+        "title": "폼 검증·알림 · 읽기 전용"
+      },
+      {
+        "id": "example-search-selects-0",
+        "title": "검색·다중 선택 · 검색형 선택"
+      },
+      {
+        "id": "example-search-selects-1",
+        "title": "검색·다중 선택 · 다중 선택"
+      },
+      {
+        "id": "example-search-selects-2",
+        "title": "검색·다중 선택 · 비동기 검색·재시도"
+      },
+      {
+        "id": "example-notifications-0",
+        "title": "공통 알림 · 성공·실패·재시도"
+      },
+      {
+        "id": "example-notifications-1",
+        "title": "공통 알림 · 비동기 처리"
+      },
+      {
+        "id": "example-notifications-2",
+        "title": "공통 알림 · 되돌리기"
+      },
+      {
+        "id": "example-content-states-0",
+        "title": "빈 화면·로딩·오류 · 빈 화면"
+      },
+      {
+        "id": "example-content-states-1",
+        "title": "빈 화면·로딩·오류 · 로딩"
+      },
+      {
+        "id": "example-content-states-2",
+        "title": "빈 화면·로딩·오류 · 오류·재시도"
+      },
+      {
+        "id": "example-number-inputs-0",
+        "title": "숫자·금액 입력 · 수량·범위"
+      },
+      {
+        "id": "example-number-inputs-1",
+        "title": "숫자·금액 입력 · 원화 금액"
+      },
+      {
+        "id": "example-number-inputs-2",
+        "title": "숫자·금액 입력 · 소수·지역 형식"
+      }
+    ],
+    "lessons": [
+      {
+        "id": "lesson-input",
+        "title": "입력창"
+      },
+      {
+        "id": "lesson-button",
+        "title": "버튼"
+      },
+      {
+        "id": "lesson-select",
+        "title": "셀렉트"
+      },
+      {
+        "id": "lesson-radio",
+        "title": "라디오"
+      },
+      {
+        "id": "lesson-checkbox",
+        "title": "체크박스"
+      },
+      {
+        "id": "lesson-textarea",
+        "title": "텍스트 영역"
+      },
+      {
+        "id": "lesson-switch",
+        "title": "스위치"
+      },
+      {
+        "id": "lesson-label",
+        "title": "라벨"
+      },
+      {
+        "id": "lesson-slider",
+        "title": "슬라이더"
+      },
+      {
+        "id": "lesson-toggle",
+        "title": "토글 버튼"
+      },
+      {
+        "id": "lesson-toggle-group",
+        "title": "토글 그룹"
+      },
+      {
+        "id": "lesson-number-input",
+        "title": "숫자·금액 입력"
+      },
+      {
+        "id": "lesson-search-select",
+        "title": "검색형 선택"
+      },
+      {
+        "id": "lesson-input-group",
+        "title": "입력 그룹"
+      },
+      {
+        "id": "lesson-button-group",
+        "title": "버튼 그룹"
+      },
+      {
+        "id": "lesson-field",
+        "title": "입력 필드·오류 안내"
+      },
+      {
+        "id": "lesson-calendar",
+        "title": "달력·날짜 선택"
+      },
+      {
+        "id": "lesson-alert",
+        "title": "안내 메시지"
+      },
+      {
+        "id": "lesson-avatar",
+        "title": "사용자 아바타"
+      },
+      {
+        "id": "lesson-badge",
+        "title": "상태 배지"
+      },
+      {
+        "id": "lesson-card",
+        "title": "카드"
+      },
+      {
+        "id": "lesson-progress",
+        "title": "진행률"
+      },
+      {
+        "id": "lesson-separator",
+        "title": "구분선"
+      },
+      {
+        "id": "lesson-skeleton",
+        "title": "로딩 자리 표시"
+      },
+      {
+        "id": "lesson-form-feedback",
+        "title": "폼 결과·재시도 안내"
+      },
+      {
+        "id": "lesson-content-state",
+        "title": "빈 화면·로딩·오류"
+      },
+      {
+        "id": "lesson-notification-toaster",
+        "title": "토스트 알림"
+      },
+      {
+        "id": "lesson-accordion",
+        "title": "아코디언"
+      },
+      {
+        "id": "lesson-collapsible",
+        "title": "접기·펼치기"
+      },
+      {
+        "id": "lesson-dialog",
+        "title": "대화상자·팝업"
+      },
+      {
+        "id": "lesson-alert-dialog",
+        "title": "확인 대화상자"
+      },
+      {
+        "id": "lesson-popover",
+        "title": "팝오버"
+      },
+      {
+        "id": "lesson-tooltip",
+        "title": "툴팁"
+      },
+      {
+        "id": "lesson-sheet",
+        "title": "측면 패널"
+      },
+      {
+        "id": "lesson-drawer",
+        "title": "하단 드로어"
+      },
+      {
+        "id": "lesson-tabs",
+        "title": "탭"
+      },
+      {
+        "id": "lesson-dropdown-menu",
+        "title": "드롭다운 메뉴"
+      },
+      {
+        "id": "lesson-command",
+        "title": "명령 검색"
+      },
+      {
+        "id": "lesson-table",
+        "title": "테이블·표"
+      },
+      {
+        "id": "lesson-sidebar",
+        "title": "사이드바 메뉴"
+      },
+      {
+        "id": "lesson-pagination",
+        "title": "페이지 이동"
+      },
+      {
+        "id": "lesson-breadcrumb",
+        "title": "현재 위치 경로"
+      },
+      {
+        "id": "lesson-spinner",
+        "title": "처리 중 표시"
+      },
+      {
+        "id": "lesson-name-action",
+        "title": "입력하고 확인하기"
+      },
+      {
+        "id": "lesson-search-filter",
+        "title": "검색과 역할 필터"
+      },
+      {
+        "id": "lesson-select-all",
+        "title": "체크박스와 전체 선택"
+      },
+      {
+        "id": "lesson-registration",
+        "title": "검증하고 등록하기"
+      },
+      {
+        "id": "lesson-team-screen",
+        "title": "등록 폼으로 팀 관리 만들기"
+      }
+    ],
+    "motions": [
+      {
+        "id": "motion-fade",
+        "title": "페이드 등장"
+      },
+      {
+        "id": "motion-slide",
+        "title": "슬라이드 등장"
+      },
+      {
+        "id": "motion-zoom",
+        "title": "확대·축소 등장"
+      },
+      {
+        "id": "motion-blur",
+        "title": "흐림 해제"
+      },
+      {
+        "id": "motion-stagger",
+        "title": "순차 등장"
+      },
+      {
+        "id": "motion-rotate-in",
+        "title": "회전 등장"
+      },
+      {
+        "id": "motion-mask-reveal",
+        "title": "마스크 펼침"
+      },
+      {
+        "id": "motion-clip-reveal",
+        "title": "클립 등장"
+      },
+      {
+        "id": "motion-flip-in",
+        "title": "뒤집기 등장"
+      },
+      {
+        "id": "motion-fold-exit",
+        "title": "접히며 퇴장"
+      },
+      {
+        "id": "motion-shared-card",
+        "title": "카드에서 상세 화면으로"
+      },
+      {
+        "id": "motion-swipe-dismiss",
+        "title": "밀어서 알림 닫기"
+      },
+      {
+        "id": "motion-press",
+        "title": "버튼 눌림"
+      },
+      {
+        "id": "motion-lift",
+        "title": "카드 떠오름"
+      },
+      {
+        "id": "motion-tilt",
+        "title": "카드 기울기"
+      },
+      {
+        "id": "motion-spotlight",
+        "title": "포인터 조명"
+      },
+      {
+        "id": "motion-ripple",
+        "title": "클릭 물결"
+      },
+      {
+        "id": "motion-underline-link",
+        "title": "링크 밑줄"
+      },
+      {
+        "id": "motion-icon-morph",
+        "title": "아이콘 전환"
+      },
+      {
+        "id": "motion-border-glow",
+        "title": "테두리 강조"
+      },
+      {
+        "id": "motion-checkbox-motion",
+        "title": "체크 전환"
+      },
+      {
+        "id": "motion-toggle-motion",
+        "title": "토글 전환"
+      },
+      {
+        "id": "motion-magnetic-button",
+        "title": "자석 버튼"
+      },
+      {
+        "id": "motion-dock-magnify",
+        "title": "도크 확대"
+      },
+      {
+        "id": "motion-accordion-motion",
+        "title": "접기·펼치기 전환"
+      },
+      {
+        "id": "motion-tabs-motion",
+        "title": "탭 표시 이동"
+      },
+      {
+        "id": "motion-dialog-motion",
+        "title": "모달 등장·닫기"
+      },
+      {
+        "id": "motion-drawer-motion",
+        "title": "사이드 패널 전환"
+      },
+      {
+        "id": "motion-list-motion",
+        "title": "목록 추가·삭제"
+      },
+      {
+        "id": "motion-dropdown-motion",
+        "title": "드롭다운 전환"
+      },
+      {
+        "id": "motion-toast-motion",
+        "title": "알림 전환"
+      },
+      {
+        "id": "motion-step-transition",
+        "title": "단계 이동"
+      },
+      {
+        "id": "motion-resize-motion",
+        "title": "크기 전환"
+      },
+      {
+        "id": "motion-page-transition",
+        "title": "페이지 전환"
+      },
+      {
+        "id": "motion-grid-list",
+        "title": "그리드·목록 재배치"
+      },
+      {
+        "id": "motion-drag-reorder",
+        "title": "드래그로 순서 바꾸기"
+      },
+      {
+        "id": "motion-typewriter",
+        "title": "타이핑 텍스트"
+      },
+      {
+        "id": "motion-word-reveal",
+        "title": "단어 순차 등장"
+      },
+      {
+        "id": "motion-text-swap",
+        "title": "문구 전환"
+      },
+      {
+        "id": "motion-count-up",
+        "title": "숫자 카운트"
+      },
+      {
+        "id": "motion-number-ticker",
+        "title": "자리별 숫자 전환"
+      },
+      {
+        "id": "motion-text-highlight",
+        "title": "문장 강조"
+      },
+      {
+        "id": "motion-letter-swap",
+        "title": "글자 교체"
+      },
+      {
+        "id": "motion-text-mask",
+        "title": "텍스트 마스크"
+      },
+      {
+        "id": "motion-number-change",
+        "title": "숫자 증감 강조"
+      },
+      {
+        "id": "motion-underline-draw",
+        "title": "밑줄 그리기"
+      },
+      {
+        "id": "motion-text-scramble",
+        "title": "텍스트 해독"
+      },
+      {
+        "id": "motion-marquee",
+        "title": "흐르는 배너"
+      },
+      {
+        "id": "motion-loading-dots",
+        "title": "로딩 점"
+      },
+      {
+        "id": "motion-progress-motion",
+        "title": "진행률 전환"
+      },
+      {
+        "id": "motion-shimmer",
+        "title": "스켈레톤 반짝임"
+      },
+      {
+        "id": "motion-success-check",
+        "title": "성공 체크 그리기"
+      },
+      {
+        "id": "motion-error-shake",
+        "title": "오류 흔들림"
+      },
+      {
+        "id": "motion-save-status",
+        "title": "저장 중→완료"
+      },
+      {
+        "id": "motion-upload-progress",
+        "title": "업로드 진행"
+      },
+      {
+        "id": "motion-circular-progress",
+        "title": "원형 진행률"
+      },
+      {
+        "id": "motion-status-morph",
+        "title": "상태 아이콘 전환"
+      },
+      {
+        "id": "motion-badge-motion",
+        "title": "알림 배지"
+      },
+      {
+        "id": "motion-chart-draw",
+        "title": "차트 선 그리기"
+      },
+      {
+        "id": "motion-flow-beam",
+        "title": "연결 흐름 표시"
+      },
+      {
+        "id": "motion-scroll-reveal",
+        "title": "스크롤 등장"
+      },
+      {
+        "id": "motion-scroll-progress",
+        "title": "스크롤 진행 표시"
+      },
+      {
+        "id": "motion-parallax",
+        "title": "부드러운 시차 이동"
+      },
+      {
+        "id": "motion-gradient-motion",
+        "title": "그라데이션 이동"
+      },
+      {
+        "id": "motion-grid-pulse",
+        "title": "격자 강조"
+      },
+      {
+        "id": "motion-card-stack",
+        "title": "스크롤 카드 쌓기"
+      },
+      {
+        "id": "motion-section-reveal",
+        "title": "구간별 등장"
+      },
+      {
+        "id": "motion-path-draw",
+        "title": "경로 그리기"
+      },
+      {
+        "id": "motion-dot-background",
+        "title": "배경 점 이동"
+      },
+      {
+        "id": "motion-reading-section",
+        "title": "읽기 구간 표시"
+      },
+      {
+        "id": "motion-sticky-story",
+        "title": "고정 장면 스토리"
+      },
+      {
+        "id": "motion-orbit-background",
+        "title": "궤도 배경"
+      },
+      {
+        "id": "motion-login-showcase",
+        "title": "로그인 화면의 모션"
+      },
+      {
+        "id": "motion-dashboard-showcase",
+        "title": "대시보드의 모션"
+      },
+      {
+        "id": "motion-list-showcase",
+        "title": "업무 목록의 모션"
+      },
+      {
+        "id": "motion-signup-showcase",
+        "title": "회원가입 단계의 모션"
+      },
+      {
+        "id": "motion-upload-showcase",
+        "title": "파일 업로드의 모션"
+      },
+      {
+        "id": "motion-search-showcase",
+        "title": "검색 결과의 모션"
+      },
+      {
+        "id": "motion-notifications-showcase",
+        "title": "알림 목록의 모션"
+      },
+      {
+        "id": "motion-save-showcase",
+        "title": "편집·저장 흐름의 모션"
+      }
+    ]
+  }
+}

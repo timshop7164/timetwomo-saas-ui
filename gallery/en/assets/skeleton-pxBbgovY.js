@@ -1,0 +1,1 @@
+import{Xt as e,qt as t}from"./index-BpnaWrk3.js";var n=e();function r({className:e,...r}){return n.jsx(`div`,{"data-slot":`skeleton`,className:t(`animate-pulse rounded-md bg-muted`,e),...r})}export{r as t};

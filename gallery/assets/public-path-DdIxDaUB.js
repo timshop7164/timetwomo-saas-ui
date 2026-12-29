@@ -1,0 +1,1 @@
+function e(e){return(typeof document>`u`?`/`:new URL(`.`,document.baseURI).pathname)+e.replace(/^\/+/,``)}export{e as t};

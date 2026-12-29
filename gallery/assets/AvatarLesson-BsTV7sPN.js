@@ -1,0 +1,1 @@
+import{Xt as e,Yn as i,qn as r}from"./index-DTJ1r7q-.js";import{n,t}from"./avatar-DqVMiUnG.js";var a=e();function o(){return a.jsxs(`div`,{className:`flex items-center gap-3`,children:[a.jsx(t,{"aria-label":i(`김개발 사용자`),children:a.jsx(n,{children:r(`김`)})}),a.jsx(`span`,{children:r(`김개발 · 개발팀`)})]})}export{o as default};

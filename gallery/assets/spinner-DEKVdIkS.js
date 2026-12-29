@@ -1,0 +1,1 @@
+import{Vn as e,Xt as i,Yn as n,qt as r}from"./index-DTJ1r7q-.js";import{t}from"./loader-circle-CJ2Jnmv_.js";e();var a=i();function o({className:e,...i}){return a.jsx(t,{"data-slot":`spinner`,role:`status`,"aria-label":n(`처리 중`),"aria-hidden":!1,className:r(`size-4 animate-spin motion-reduce:animate-none`,e),...i})}export{o as t};

@@ -1,0 +1,1085 @@
+{
+  "examples": 108,
+  "entries": [
+    {
+      "id": "buttons",
+      "variant": 0,
+      "entry": "DefaultButtonExample.tsx",
+      "archive": "DefaultButtonExample.zip",
+      "label": "Button / Default",
+      "files": 25,
+      "bytes": 104948,
+      "sha256": "7162e15b98e09cce6723b4101a002ad8f76908bf517ad100d45de35f88e6b9e5"
+    },
+    {
+      "id": "buttons",
+      "variant": 1,
+      "entry": "SecondaryButtonExample.tsx",
+      "archive": "SecondaryButtonExample.zip",
+      "label": "Button / Secondary",
+      "files": 25,
+      "bytes": 104969,
+      "sha256": "74ea68095fb9e0804149efbf83e4f13be64c608cf3eedbabf5ae7d7c9a4da03e"
+    },
+    {
+      "id": "buttons",
+      "variant": 2,
+      "entry": "OutlineButtonExample.tsx",
+      "archive": "OutlineButtonExample.zip",
+      "label": "Button / Outline",
+      "files": 25,
+      "bytes": 104957,
+      "sha256": "7c96f1b18318b81ff414fa8a5b52f1c1be20d5aaef7ce1f8f43d0ed3acae3594"
+    },
+    {
+      "id": "buttons",
+      "variant": 3,
+      "entry": "GhostButtonExample.tsx",
+      "archive": "GhostButtonExample.zip",
+      "label": "Button / Ghost",
+      "files": 25,
+      "bytes": 104951,
+      "sha256": "10c6083c4105585d26e2cb2bd293e50bfb62b6d9726a48628a4f6584d67d26a0"
+    },
+    {
+      "id": "buttons",
+      "variant": 4,
+      "entry": "LinkButtonExample.tsx",
+      "archive": "LinkButtonExample.zip",
+      "label": "Button / Link",
+      "files": 25,
+      "bytes": 104947,
+      "sha256": "45c705bcb8fc7e86a575e93745060bd8f878fb5305b46fb98971a37b3a5426b7"
+    },
+    {
+      "id": "buttons",
+      "variant": 5,
+      "entry": "DestructiveButtonExample.tsx",
+      "archive": "DestructiveButtonExample.zip",
+      "label": "Button / Destructive",
+      "files": 25,
+      "bytes": 104974,
+      "sha256": "6d6e5420ac3baa1bf10000391033f4691e34c96a3b28dfa98006e9ded9798b22"
+    },
+    {
+      "id": "forms",
+      "variant": 0,
+      "entry": "CreateWorkspaceExample.tsx",
+      "archive": "CreateWorkspaceExample.zip",
+      "label": "Form / Workspace",
+      "files": 35,
+      "bytes": 117913,
+      "sha256": "d92a2ebf708f46ecac7328088ef92a2f3bbd19c638a9ee7ad88b5aee5990bdbd"
+    },
+    {
+      "id": "forms",
+      "variant": 1,
+      "entry": "InviteTeamMemberExample.tsx",
+      "archive": "InviteTeamMemberExample.zip",
+      "label": "Form / Invite team",
+      "files": 35,
+      "bytes": 117930,
+      "sha256": "8f3fae05d0768c53ec075755dd84abfbb86f8e36beac3745944ccf8336a0df9d"
+    },
+    {
+      "id": "forms",
+      "variant": 2,
+      "entry": "WorkspaceLoginExample.tsx",
+      "archive": "WorkspaceLoginExample.zip",
+      "label": "Form / Sign in",
+      "files": 35,
+      "bytes": 117928,
+      "sha256": "b548065482fc09440bd65c2ae5fcdbc183e5df2cdec4599038cfc4561e47f7f6"
+    },
+    {
+      "id": "tables",
+      "variant": 0,
+      "entry": "TeamMembersTableExample.tsx",
+      "archive": "TeamMembersTableExample.zip",
+      "label": "Table / Team members",
+      "files": 33,
+      "bytes": 115398,
+      "sha256": "f619953cfc935aff6bbf1a16bf224ec4ab1821bdb727b01bad55ce2a0acfd22d"
+    },
+    {
+      "id": "tables",
+      "variant": 1,
+      "entry": "PaymentHistoryTableExample.tsx",
+      "archive": "PaymentHistoryTableExample.zip",
+      "label": "Table / Payment history",
+      "files": 32,
+      "bytes": 114808,
+      "sha256": "ee200aed29bb4e458f5d2843f0db1c698a0e68badbcbf386a99f3ef8b69d44f3"
+    },
+    {
+      "id": "tables",
+      "variant": 2,
+      "entry": "ProjectsTableExample.tsx",
+      "archive": "ProjectsTableExample.zip",
+      "label": "Table / Project",
+      "files": 32,
+      "bytes": 114295,
+      "sha256": "b32f9c0ac5e7445bdfdbe2c9aacc7a1820b16766a6451702cdf28e1f8aa726d4"
+    },
+    {
+      "id": "tables",
+      "variant": 3,
+      "entry": "StickyHeaderTableExample.tsx",
+      "archive": "StickyHeaderTableExample.zip",
+      "label": "Table / Sticky header",
+      "files": 38,
+      "bytes": 129235,
+      "sha256": "879a663b077a163a7dc2d5baaf0f7faa3a63fa51f35448a2f51279e0db8a1a7d"
+    },
+    {
+      "id": "tables",
+      "variant": 4,
+      "entry": "WideDataTableExample.tsx",
+      "archive": "WideDataTableExample.zip",
+      "label": "Table / Multicolumn horizontal scrolling",
+      "files": 38,
+      "bytes": 129231,
+      "sha256": "81c800dfd4c860a0fb4048ba5501aeea5e3a4b33d57e772aa9e1f702cc08f577"
+    },
+    {
+      "id": "dashboards",
+      "variant": 0,
+      "entry": "RevenueDashboardExample.tsx",
+      "archive": "RevenueDashboardExample.zip",
+      "label": "Dashboard / Revenue",
+      "files": 30,
+      "bytes": 113334,
+      "sha256": "17033b9e60099cdbe7b3be2161c02ed3534ad0fe2ca9e4702783e836e7bbdd43"
+    },
+    {
+      "id": "dashboards",
+      "variant": 1,
+      "entry": "AcquisitionDashboardExample.tsx",
+      "archive": "AcquisitionDashboardExample.zip",
+      "label": "Dashboard / Acquisition",
+      "files": 30,
+      "bytes": 113350,
+      "sha256": "028904dcb28e5f2410b26d246cb89295cf9c502cef34ef4d2f92af5d35e6f329"
+    },
+    {
+      "id": "dashboards",
+      "variant": 2,
+      "entry": "ActivityDashboardExample.tsx",
+      "archive": "ActivityDashboardExample.zip",
+      "label": "Dashboard / Activity",
+      "files": 30,
+      "bytes": 113345,
+      "sha256": "ce9d53b561aa8e9a10f498932761d2b6e9e732c1343f2dc43256db26057e76c5"
+    },
+    {
+      "id": "navigation",
+      "variant": 0,
+      "entry": "CollapsibleSidebarExample.tsx",
+      "archive": "CollapsibleSidebarExample.zip",
+      "label": "Menus and navigation / Collapsible sidebar",
+      "files": 27,
+      "bytes": 107225,
+      "sha256": "0bee23ab31c555723e1f19453a48d10cf49c0b445124311cb73ba0b28f54043f"
+    },
+    {
+      "id": "navigation",
+      "variant": 1,
+      "entry": "HeaderNavigationExample.tsx",
+      "archive": "HeaderNavigationExample.zip",
+      "label": "Menus and navigation / Top menu",
+      "files": 28,
+      "bytes": 109119,
+      "sha256": "8850b02ab1aaabdb6c6b4d3df30796fc89ce330f19a021006000431003f3efe6"
+    },
+    {
+      "id": "navigation",
+      "variant": 2,
+      "entry": "ProjectTabsExample.tsx",
+      "archive": "ProjectTabsExample.zip",
+      "label": "Menus and navigation / Tab navigation",
+      "files": 28,
+      "bytes": 108508,
+      "sha256": "4ead62f8bd3ca80217892ed997ab02a957bf8509fbb642345e69ca903fb11fbf"
+    },
+    {
+      "id": "navigation",
+      "variant": 3,
+      "entry": "CommandSearchExample.tsx",
+      "archive": "CommandSearchExample.zip",
+      "label": "Menus and navigation / Command search",
+      "files": 29,
+      "bytes": 111033,
+      "sha256": "e1e27aa6b2648f70e0c61218a14e44f091a3611674ee4543776b2a40b1776100"
+    },
+    {
+      "id": "navigation",
+      "variant": 4,
+      "entry": "PageNavigationExample.tsx",
+      "archive": "PageNavigationExample.zip",
+      "label": "Menus and navigation / Page navigation",
+      "files": 27,
+      "bytes": 108330,
+      "sha256": "27ff10f45fa83ff2d93500bd0c0cbc141d7e228b03f35ab526b1b6c6305e23b8"
+    },
+    {
+      "id": "feedback",
+      "variant": 0,
+      "entry": "InlineAlertExample.tsx",
+      "archive": "InlineAlertExample.zip",
+      "label": "Notifications and popups / Notification message",
+      "files": 27,
+      "bytes": 106160,
+      "sha256": "02391e8d202f13aae82634eb606a7b96a6114f62b83e72b1be7e9adc91d4458f"
+    },
+    {
+      "id": "feedback",
+      "variant": 1,
+      "entry": "DeleteConfirmationExample.tsx",
+      "archive": "DeleteConfirmationExample.zip",
+      "label": "Notifications and popups / Confirmation popup",
+      "files": 28,
+      "bytes": 107826,
+      "sha256": "364d5d43226571e994f61d403052742af32915077bb3136595714c884a269089"
+    },
+    {
+      "id": "feedback",
+      "variant": 2,
+      "entry": "NotificationCenterExample.tsx",
+      "archive": "NotificationCenterExample.zip",
+      "label": "Notifications and popups / Notification center",
+      "files": 27,
+      "bytes": 106781,
+      "sha256": "7ab04046a11aefa1cd2ae278cc00bfbe5b418c85353d75203cb5d4eea215b786"
+    },
+    {
+      "id": "feedback",
+      "variant": 3,
+      "entry": "EmptyProjectStateExample.tsx",
+      "archive": "EmptyProjectStateExample.zip",
+      "label": "Notifications and popups / Empty screen",
+      "files": 29,
+      "bytes": 107709,
+      "sha256": "d35635b1a5e84cf8ee4e5b9b47b83ffd2c11bc3d68b433c42881d31d7b8ae0e1"
+    },
+    {
+      "id": "feedback",
+      "variant": 4,
+      "entry": "LoadingAndErrorExample.tsx",
+      "archive": "LoadingAndErrorExample.zip",
+      "label": "Notifications and popups / Loading and errors",
+      "files": 29,
+      "bytes": 107677,
+      "sha256": "489ec51dd22f9c38018b2a78cee884d84293a69bb45a1621eb7a3a7f6a82030b"
+    },
+    {
+      "id": "auth",
+      "variant": 0,
+      "entry": "EmailLoginExample.tsx",
+      "archive": "EmailLoginExample.zip",
+      "label": "Authentication / Email sign-in",
+      "files": 34,
+      "bytes": 117704,
+      "sha256": "10ac828a96bc4ef325b6c445794f8c46555779a04b4c87273085cd996044b706"
+    },
+    {
+      "id": "auth",
+      "variant": 1,
+      "entry": "SignUpExample.tsx",
+      "archive": "SignUpExample.zip",
+      "label": "Authentication / Sign up",
+      "files": 34,
+      "bytes": 117710,
+      "sha256": "b4f29f2ef053d857dc08cf9f403fe7699bd1c7a0675aee886f370fbc5ddb6cb6"
+    },
+    {
+      "id": "auth",
+      "variant": 2,
+      "entry": "PasswordResetExample.tsx",
+      "archive": "PasswordResetExample.zip",
+      "label": "Authentication / Reset password",
+      "files": 34,
+      "bytes": 117710,
+      "sha256": "ed0daae24646fa022c48902653e1a10847f160dee288a6bc2b2158a8ce08f176"
+    },
+    {
+      "id": "auth",
+      "variant": 3,
+      "entry": "VerifyCodeExample.tsx",
+      "archive": "VerifyCodeExample.zip",
+      "label": "Authentication / Verification code",
+      "files": 36,
+      "bytes": 118813,
+      "sha256": "7a6b8341d48ed43f22293bb37c2003d959873eb358b82c371a173067c1d90faf"
+    },
+    {
+      "id": "auth",
+      "variant": 4,
+      "entry": "SocialLoginExample.tsx",
+      "archive": "SocialLoginExample.zip",
+      "label": "Authentication / Social login",
+      "files": 36,
+      "bytes": 118697,
+      "sha256": "230b30139e0b1a4e0c04640bcfc74e8509b7910bbba813fa225fa201ff451c11"
+    },
+    {
+      "id": "onboarding",
+      "variant": 0,
+      "entry": "GettingStartedChecklistExample.tsx",
+      "archive": "GettingStartedChecklistExample.zip",
+      "label": "Onboarding / Getting-started checklist",
+      "files": 39,
+      "bytes": 123702,
+      "sha256": "2d006de4e9f15a5e833fbfbd96ef24c7aaae7971b0f0238c67cf5963ef290a10"
+    },
+    {
+      "id": "onboarding",
+      "variant": 1,
+      "entry": "SetupWizardExample.tsx",
+      "archive": "SetupWizardExample.zip",
+      "label": "Onboarding / Step-by-step setup",
+      "files": 39,
+      "bytes": 123675,
+      "sha256": "cf9526c062113b57600b4137c938b797a57b4d05cb2473a8ffb51c7122baa64d"
+    },
+    {
+      "id": "onboarding",
+      "variant": 2,
+      "entry": "WorkspacePickerExample.tsx",
+      "archive": "WorkspacePickerExample.zip",
+      "label": "Onboarding / Select workspace",
+      "files": 39,
+      "bytes": 123673,
+      "sha256": "b968fc606a3b6760bc22c1eb84a1cefccd2a2a4ca4af56e5c136366336681259"
+    },
+    {
+      "id": "onboarding",
+      "variant": 3,
+      "entry": "InterestPickerExample.tsx",
+      "archive": "InterestPickerExample.zip",
+      "label": "Onboarding / Select interests",
+      "files": 39,
+      "bytes": 123674,
+      "sha256": "1aa9f6c7c8420499fb0586c87abec0c1b6137d3118af47e84a40a7392a55278f"
+    },
+    {
+      "id": "onboarding",
+      "variant": 4,
+      "entry": "OnboardingCompleteExample.tsx",
+      "archive": "OnboardingCompleteExample.zip",
+      "label": "Onboarding / Completion screen",
+      "files": 39,
+      "bytes": 123667,
+      "sha256": "d350cc08b0e497b67ef9de9a9429e30acbc7bbf767cc39844ddf96f5d9a55629"
+    },
+    {
+      "id": "settings",
+      "variant": 0,
+      "entry": "ProfileSettingsExample.tsx",
+      "archive": "ProfileSettingsExample.zip",
+      "label": "Account and team settings / Profile",
+      "files": 40,
+      "bytes": 126242,
+      "sha256": "21a129fa040dd77f337aff6a8df638b2a15143b7392d2539cc41ca9f6259556a"
+    },
+    {
+      "id": "settings",
+      "variant": 1,
+      "entry": "NotificationSettingsExample.tsx",
+      "archive": "NotificationSettingsExample.zip",
+      "label": "Account and team settings / Notification settings",
+      "files": 40,
+      "bytes": 126270,
+      "sha256": "d96ec9eda11ded4de5ae52676319e42a8375b4e2c39ab44365ecc4e2cb9bf188"
+    },
+    {
+      "id": "settings",
+      "variant": 2,
+      "entry": "TeamSettingsExample.tsx",
+      "archive": "TeamSettingsExample.zip",
+      "label": "Account and team settings / Team members",
+      "files": 40,
+      "bytes": 126246,
+      "sha256": "76aff3c97c4b33dc58151837cf3aa7de7c4fe65aae9da298d753f2855b6289d0"
+    },
+    {
+      "id": "settings",
+      "variant": 3,
+      "entry": "RolePermissionsExample.tsx",
+      "archive": "RolePermissionsExample.zip",
+      "label": "Account and team settings / Roles and permissions",
+      "files": 40,
+      "bytes": 126269,
+      "sha256": "b919ddcfe6af7cdf749a9010717833d20e33b72d4f3ea56640e0ad5604d76ac0"
+    },
+    {
+      "id": "settings",
+      "variant": 4,
+      "entry": "AppearanceSettingsExample.tsx",
+      "archive": "AppearanceSettingsExample.zip",
+      "label": "Account and team settings / Appearance settings",
+      "files": 40,
+      "bytes": 126260,
+      "sha256": "00df880e1832dc230f4b0d146e4935cb128becdfd136cf53554ef8e0b0094d50"
+    },
+    {
+      "id": "billing",
+      "variant": 0,
+      "entry": "PlanComparisonExample.tsx",
+      "archive": "PlanComparisonExample.zip",
+      "label": "Pricing and billing / Compare plans",
+      "files": 30,
+      "bytes": 110415,
+      "sha256": "40b9784983431caf60e0a94f853be802922db6260daa57bb80f411c8d2b5097f"
+    },
+    {
+      "id": "billing",
+      "variant": 1,
+      "entry": "ChangePlanExample.tsx",
+      "archive": "ChangePlanExample.zip",
+      "label": "Pricing and billing / Change plan",
+      "files": 30,
+      "bytes": 111533,
+      "sha256": "17f6e7b8ae50df2302bdb428295817d7b501af119f071fbfda6461bf70d9fea9"
+    },
+    {
+      "id": "billing",
+      "variant": 2,
+      "entry": "UsageMeterExample.tsx",
+      "archive": "UsageMeterExample.zip",
+      "label": "Pricing and billing / Usage",
+      "files": 28,
+      "bytes": 108325,
+      "sha256": "3ee182811a903b28c970231a29c350ba31b8339dc8cc1eca6927cc865d31e107"
+    },
+    {
+      "id": "billing",
+      "variant": 3,
+      "entry": "InvoiceHistoryExample.tsx",
+      "archive": "InvoiceHistoryExample.zip",
+      "label": "Pricing and billing / Invoice history",
+      "files": 29,
+      "bytes": 110950,
+      "sha256": "dfa48201780a9b2a89aa0289124d9cd32063cd14af1410e8a8efac65e6bc4adb"
+    },
+    {
+      "id": "billing",
+      "variant": 4,
+      "entry": "PaymentMethodsExample.tsx",
+      "archive": "PaymentMethodsExample.zip",
+      "label": "Pricing and billing / Payment methods",
+      "files": 31,
+      "bytes": 111988,
+      "sha256": "d4b32cdd1e688a766929ebb8dae5e105ec7ad801016be79a471fb8454d485102"
+    },
+    {
+      "id": "selection",
+      "variant": 0,
+      "entry": "ProjectSelectExample.tsx",
+      "archive": "ProjectSelectExample.zip",
+      "label": "Selection input / Single selection",
+      "files": 34,
+      "bytes": 117009,
+      "sha256": "71e07f0f06019996c460a60e7fd48f9c363e33642f3e526eef0e460df44d174c"
+    },
+    {
+      "id": "selection",
+      "variant": 1,
+      "entry": "ProjectSearchExample.tsx",
+      "archive": "ProjectSearchExample.zip",
+      "label": "Selection input / Searchable selection",
+      "files": 34,
+      "bytes": 117017,
+      "sha256": "ff8da122dc66833783355d0bec7a501960e1047ad5720b19c826b23614d68719"
+    },
+    {
+      "id": "selection",
+      "variant": 2,
+      "entry": "MultiProjectSelectExample.tsx",
+      "archive": "MultiProjectSelectExample.zip",
+      "label": "Selection input / Multiple selection",
+      "files": 34,
+      "bytes": 117030,
+      "sha256": "f3fed4a4ee440c6e484643f37a898c2876e3ed90d46d2eab62fcf3c788992975"
+    },
+    {
+      "id": "selection",
+      "variant": 3,
+      "entry": "NoSearchResultsExample.tsx",
+      "archive": "NoSearchResultsExample.zip",
+      "label": "Selection input / No results",
+      "files": 34,
+      "bytes": 117026,
+      "sha256": "1993075b9025fa48464a8b17736451d1043531647006be303e1932e880dfbc72"
+    },
+    {
+      "id": "dates",
+      "variant": 0,
+      "entry": "SingleDateExample.tsx",
+      "archive": "SingleDateExample.zip",
+      "label": "Dates and ranges / Select date",
+      "files": 29,
+      "bytes": 110681,
+      "sha256": "37b6af78a563b433c3f7d91e5ac96be25f8382f115ed7b9bc95ac7bcc9e87bfc"
+    },
+    {
+      "id": "dates",
+      "variant": 1,
+      "entry": "DateRangeExample.tsx",
+      "archive": "DateRangeExample.zip",
+      "label": "Dates and ranges / Select period",
+      "files": 29,
+      "bytes": 110681,
+      "sha256": "4cbc5dac54e73e786170d67136ee38e0dffec5309df3235ba720b22a2803c6b8"
+    },
+    {
+      "id": "dates",
+      "variant": 2,
+      "entry": "RestrictedDateExample.tsx",
+      "archive": "RestrictedDateExample.zip",
+      "label": "Dates and ranges / Selection restrictions",
+      "files": 29,
+      "bytes": 110704,
+      "sha256": "2dd500e07e1e9597a8b67b596a78839114b36375eb33f57302d7d2b8fc6dbdc3"
+    },
+    {
+      "id": "dates",
+      "variant": 3,
+      "entry": "QuickDateRangeExample.tsx",
+      "archive": "QuickDateRangeExample.zip",
+      "label": "Dates and ranges / Quick ranges",
+      "files": 29,
+      "bytes": 110695,
+      "sha256": "4eefb15dec5152b3428362b96594071c0d1eea39f49b2e0060457221301c27c6"
+    },
+    {
+      "id": "panels",
+      "variant": 0,
+      "entry": "DetailsSheetExample.tsx",
+      "archive": "DetailsSheetExample.zip",
+      "label": "Sheet and drawer / Details sheet",
+      "files": 30,
+      "bytes": 110039,
+      "sha256": "aaf6e31d1394cd3362443eac6e7bd016906a1d81a94a7c6b5f307db23d839fde"
+    },
+    {
+      "id": "panels",
+      "variant": 1,
+      "entry": "EditSheetExample.tsx",
+      "archive": "EditSheetExample.zip",
+      "label": "Sheet and drawer / Edit sheet",
+      "files": 31,
+      "bytes": 112919,
+      "sha256": "4ce7f2b3863f87925c1f31c274dfc008afd23dee318e0f3283bdf15973d1d7d0"
+    },
+    {
+      "id": "panels",
+      "variant": 2,
+      "entry": "FilterSheetExample.tsx",
+      "archive": "FilterSheetExample.zip",
+      "label": "Sheet and drawer / Filter sheet",
+      "files": 31,
+      "bytes": 112537,
+      "sha256": "32a7dc91972d98c70bed324834565b972f90a08eaba1b629157ef2721b0f6db3"
+    },
+    {
+      "id": "panels",
+      "variant": 3,
+      "entry": "MobileDrawerExample.tsx",
+      "archive": "MobileDrawerExample.zip",
+      "label": "Sheet and drawer / Mobile drawer",
+      "files": 28,
+      "bytes": 108433,
+      "sha256": "6d01e445b40798c608aef2f44eb45aa680d69f3942096c911fd049af3a5308f6"
+    },
+    {
+      "id": "help",
+      "variant": 0,
+      "entry": "ContextTooltipExample.tsx",
+      "archive": "ContextTooltipExample.zip",
+      "label": "Tooltip and popover / Tooltip",
+      "files": 29,
+      "bytes": 108744,
+      "sha256": "57fdbed8f2d5989949848d738f0b1900ee0affbdaba17d0f5078009415555955"
+    },
+    {
+      "id": "help",
+      "variant": 1,
+      "entry": "MetricHelpExample.tsx",
+      "archive": "MetricHelpExample.zip",
+      "label": "Tooltip and popover / Metric explanation",
+      "files": 28,
+      "bytes": 107573,
+      "sha256": "1ef092408d27bd24cbb02d52fa08647f9ce59866bb45d9c4d94dafe697d6796b"
+    },
+    {
+      "id": "help",
+      "variant": 2,
+      "entry": "QuickSettingsExample.tsx",
+      "archive": "QuickSettingsExample.zip",
+      "label": "Tooltip and popover / Quick settings",
+      "files": 31,
+      "bytes": 111656,
+      "sha256": "9e86350105d8503e64c673127b6300582f45aae568124cdea9b645bdeb180a2e"
+    },
+    {
+      "id": "help",
+      "variant": 3,
+      "entry": "MemberCardExample.tsx",
+      "archive": "MemberCardExample.zip",
+      "label": "Tooltip and popover / Member card",
+      "files": 29,
+      "bytes": 108708,
+      "sha256": "5f771f063c47c8d707318f59a4c8a63ef78524cff3ed7103dba1958229c2979b"
+    },
+    {
+      "id": "accordion",
+      "variant": 0,
+      "entry": "SingleAccordionExample.tsx",
+      "archive": "SingleAccordionExample.zip",
+      "label": "Accordion / Single expansion",
+      "files": 28,
+      "bytes": 106976,
+      "sha256": "fb27a1f58c47794dfb737b3d4e4d91183b255c7ad828b9a864cf601546edbbcb"
+    },
+    {
+      "id": "accordion",
+      "variant": 1,
+      "entry": "MultipleAccordionExample.tsx",
+      "archive": "MultipleAccordionExample.zip",
+      "label": "Accordion / Multiple items",
+      "files": 28,
+      "bytes": 106965,
+      "sha256": "2e9231694abef2b7319d7596419017d5ca588239e58698ecdb9dd6a93d8ea2f8"
+    },
+    {
+      "id": "accordion",
+      "variant": 2,
+      "entry": "DefaultOpenAccordionExample.tsx",
+      "archive": "DefaultOpenAccordionExample.zip",
+      "label": "Accordion / Initially expanded",
+      "files": 28,
+      "bytes": 107094,
+      "sha256": "4bfe10c7deac03f1aeb5b569a3e472fe8d24c49e11e8d20dd4a7f5d4579a02f2"
+    },
+    {
+      "id": "accordion",
+      "variant": 3,
+      "entry": "SettingsAccordionExample.tsx",
+      "archive": "SettingsAccordionExample.zip",
+      "label": "Accordion / Settings group",
+      "files": 31,
+      "bytes": 110364,
+      "sha256": "858298e7aec81d7507e31493b470a3990be8828fa7c4d192cbfbd21be3418059"
+    },
+    {
+      "id": "uploads",
+      "variant": 0,
+      "entry": "SingleFileUploadExample.tsx",
+      "archive": "SingleFileUploadExample.zip",
+      "label": "File upload / Single file",
+      "files": 28,
+      "bytes": 108604,
+      "sha256": "91ba8b9a5fdcc80bf0ee79c782eb9f36fe010a9e18ee0b64b18286c67028d70a"
+    },
+    {
+      "id": "uploads",
+      "variant": 1,
+      "entry": "MultipleFileUploadExample.tsx",
+      "archive": "MultipleFileUploadExample.zip",
+      "label": "File upload / Multiple files",
+      "files": 28,
+      "bytes": 108613,
+      "sha256": "1f45d7c708f9bf5b65b8a9a17944bc1c83150bde2e272bfc1e8409cbdb2ddad7"
+    },
+    {
+      "id": "uploads",
+      "variant": 2,
+      "entry": "ImagePreviewUploadExample.tsx",
+      "archive": "ImagePreviewUploadExample.zip",
+      "label": "File upload / Image preview",
+      "files": 28,
+      "bytes": 108631,
+      "sha256": "18dcb4d456886bfdc9a02b9920689704cb6d7ccfb18401b9ae519b466056e741"
+    },
+    {
+      "id": "uploads",
+      "variant": 3,
+      "entry": "UploadErrorsExample.tsx",
+      "archive": "UploadErrorsExample.zip",
+      "label": "File upload / Error state",
+      "files": 28,
+      "bytes": 108589,
+      "sha256": "e944857560141f4868044563c7a931b9743f88de2f160503ae7ebf3b1347b4fd"
+    },
+    {
+      "id": "layouts",
+      "variant": 0,
+      "entry": "SidebarLayoutExample.tsx",
+      "archive": "SidebarLayoutExample.zip",
+      "label": "Layout / Left-sidebar layout",
+      "files": 31,
+      "bytes": 113945,
+      "sha256": "00189bd25b2267994ba8894509e9a7564ccd9175e96f399afa1693f4866c4ea8"
+    },
+    {
+      "id": "layouts",
+      "variant": 1,
+      "entry": "TopNavigationLayoutExample.tsx",
+      "archive": "TopNavigationLayoutExample.zip",
+      "label": "Layout / Top-menu layout",
+      "files": 31,
+      "bytes": 114001,
+      "sha256": "326c6b6636c2170b067a3cfa3bce94be3c99e1cca98ca4288b1034a8edfd6f11"
+    },
+    {
+      "id": "layouts",
+      "variant": 2,
+      "entry": "DualNavigationLayoutExample.tsx",
+      "archive": "DualNavigationLayoutExample.zip",
+      "label": "Layout / Icon rail and submenu layout",
+      "files": 31,
+      "bytes": 114036,
+      "sha256": "31eef646a4b1aeb9079b0e9f0c95467583e8dd98c157cd971606c6a23972cc93"
+    },
+    {
+      "id": "layouts",
+      "variant": 3,
+      "entry": "MasterDetailLayoutExample.tsx",
+      "archive": "MasterDetailLayoutExample.zip",
+      "label": "Layout / List and detail",
+      "files": 31,
+      "bytes": 113638,
+      "sha256": "15a86319edf8dbbc88b149cce2244e24aca306b1c56286ed0993f7c62ffeb5f1"
+    },
+    {
+      "id": "layouts",
+      "variant": 4,
+      "entry": "CenteredLayoutExample.tsx",
+      "archive": "CenteredLayoutExample.zip",
+      "label": "Layout / Centered layout",
+      "files": 31,
+      "bytes": 113244,
+      "sha256": "0d83cb53f02478535156f9222b68fc5ddfa3253fdd57712117660d4fa6c51596"
+    },
+    {
+      "id": "layouts",
+      "variant": 5,
+      "entry": "SplitLayoutExample.tsx",
+      "archive": "SplitLayoutExample.zip",
+      "label": "Layout / Split layout",
+      "files": 31,
+      "bytes": 113220,
+      "sha256": "acafda3db7e6cb51a2885f1bb6aee1c10d80a766c410b1e3afa3ed5426ecc96d"
+    },
+    {
+      "id": "workflows",
+      "variant": 0,
+      "entry": "ProjectManagerExample.tsx",
+      "archive": "ProjectManagerExample.zip",
+      "label": "Product screens / Project management",
+      "files": 39,
+      "bytes": 129413,
+      "sha256": "d4e4b8556805a7ce1019325d820eee01c270002eb9609f797b8b57df81df2100"
+    },
+    {
+      "id": "workflows",
+      "variant": 1,
+      "entry": "CustomerManagerExample.tsx",
+      "archive": "CustomerManagerExample.zip",
+      "label": "Product screens / Customer management",
+      "files": 39,
+      "bytes": 129377,
+      "sha256": "a54a4232d5a0b8a669d85101cb023158b0e6e3354f3e41af7e9af0921e622770"
+    },
+    {
+      "id": "workflows",
+      "variant": 2,
+      "entry": "TeamWorkspaceExample.tsx",
+      "archive": "TeamWorkspaceExample.zip",
+      "label": "Product screens / Team workspace",
+      "files": 39,
+      "bytes": 128897,
+      "sha256": "dcc2a0e86d1988c8057b694e34d36f5edeb65a6007f1e975b3c26c798db90080"
+    },
+    {
+      "id": "workflows",
+      "variant": 3,
+      "entry": "QueryWorkbenchExample.tsx",
+      "archive": "QueryWorkbenchExample.zip",
+      "label": "Product screens / Detailed query and results table",
+      "files": 38,
+      "bytes": 129546,
+      "sha256": "7842deb9bfb2714ad7784d213b72134b5c2f681b1310622356b714ef68ca5799"
+    },
+    {
+      "id": "input-groups",
+      "variant": 0,
+      "entry": "SearchInputGroupExample.tsx",
+      "archive": "SearchInputGroupExample.zip",
+      "label": "Input group / Search and clear",
+      "files": 28,
+      "bytes": 106387,
+      "sha256": "feeb09b27f65fc899467ffedd75a90fdd73017b2bc45954ea7731baf36d040bf"
+    },
+    {
+      "id": "input-groups",
+      "variant": 1,
+      "entry": "PasswordInputGroupExample.tsx",
+      "archive": "PasswordInputGroupExample.zip",
+      "label": "Input group / Show password",
+      "files": 28,
+      "bytes": 106310,
+      "sha256": "ed9924b3cef152cf09b78b2b6bbae8518c0734ee98a2a385b6c2a317e6f82e97"
+    },
+    {
+      "id": "input-groups",
+      "variant": 2,
+      "entry": "MemoInputGroupExample.tsx",
+      "archive": "MemoInputGroupExample.zip",
+      "label": "Input group / Notes and character count",
+      "files": 28,
+      "bytes": 106184,
+      "sha256": "b323239b399702a4490a10bacfce8d08088d64d0e934fedb15b745c1373eafc0"
+    },
+    {
+      "id": "button-groups",
+      "variant": 0,
+      "entry": "PaginationButtonsExample.tsx",
+      "archive": "PaginationButtonsExample.zip",
+      "label": "Button group / Pagination",
+      "files": 21,
+      "bytes": 100581,
+      "sha256": "ffcef53725668221c7ee467f1bdcf22eca8a68f060ad608006b058670298b3e7"
+    },
+    {
+      "id": "button-groups",
+      "variant": 1,
+      "entry": "ZoomButtonsExample.tsx",
+      "archive": "ZoomButtonsExample.zip",
+      "label": "Button group / Vertical zoom controls",
+      "files": 21,
+      "bytes": 100561,
+      "sha256": "d41cb24931c04acc6b23fe791e5fef41cd1289a378acf3b353df336b98335d04"
+    },
+    {
+      "id": "button-groups",
+      "variant": 2,
+      "entry": "SplitSaveButtonExample.tsx",
+      "archive": "SplitSaveButtonExample.zip",
+      "label": "Button group / Split save menu",
+      "files": 22,
+      "bytes": 102390,
+      "sha256": "ef7778732772115f8fc2191044f23b84183009a9c109e5acb5dca8d884ef1db2"
+    },
+    {
+      "id": "sliders",
+      "variant": 0,
+      "entry": "VolumeSliderExample.tsx",
+      "archive": "VolumeSliderExample.zip",
+      "label": "Slider / Single value",
+      "files": 21,
+      "bytes": 100596,
+      "sha256": "4aa57b93c4fb138335203091820cd8983fad0120c4992d46afa332c287b0c10d"
+    },
+    {
+      "id": "sliders",
+      "variant": 1,
+      "entry": "BudgetRangeSliderExample.tsx",
+      "archive": "BudgetRangeSliderExample.zip",
+      "label": "Slider / Range selection",
+      "files": 21,
+      "bytes": 100636,
+      "sha256": "ae148068a9afa2a42094aa962f613450d5f944be34f21846582d42dde9db248c"
+    },
+    {
+      "id": "sliders",
+      "variant": 2,
+      "entry": "VerticalSliderExample.tsx",
+      "archive": "VerticalSliderExample.zip",
+      "label": "Slider / Vertical and locked",
+      "files": 21,
+      "bytes": 100605,
+      "sha256": "7cf239f7139e076d092171493851f0bed5cd98f5c391ea8dcc52329373bfe268"
+    },
+    {
+      "id": "toggle-groups",
+      "variant": 0,
+      "entry": "SingleViewToggleExample.tsx",
+      "archive": "SingleViewToggleExample.zip",
+      "label": "Toggle group / Single selection",
+      "files": 21,
+      "bytes": 100570,
+      "sha256": "d5c0f137dd9b4749a44239fead352593806efc9bcfe06125faa5525fa325fd1f"
+    },
+    {
+      "id": "toggle-groups",
+      "variant": 1,
+      "entry": "TextFormattingTogglesExample.tsx",
+      "archive": "TextFormattingTogglesExample.zip",
+      "label": "Toggle group / Multiple formats",
+      "files": 21,
+      "bytes": 100513,
+      "sha256": "457bde50336aa55fb4823a8e50a95eb6321f30bc7d8e78c39e9ca22bd366180f"
+    },
+    {
+      "id": "toggle-groups",
+      "variant": 2,
+      "entry": "DisabledVerticalTogglesExample.tsx",
+      "archive": "DisabledVerticalTogglesExample.zip",
+      "label": "Toggle group / Vertical and disabled",
+      "files": 21,
+      "bytes": 100607,
+      "sha256": "438a5674078961654b90ba6deb95bddc0aea1c2835e1eb85fd55fbe9b067e40d"
+    },
+    {
+      "id": "form-feedback",
+      "variant": 0,
+      "entry": "ValidatedFormExample.tsx",
+      "archive": "ValidatedFormExample.zip",
+      "label": "Form validation and feedback / Field validation",
+      "files": 28,
+      "bytes": 107070,
+      "sha256": "79566f0f72c6ded5c113976a6bbde2d4c48ac1e57f45f030976c0f11bf32c1ac"
+    },
+    {
+      "id": "form-feedback",
+      "variant": 1,
+      "entry": "RetryableFormExample.tsx",
+      "archive": "RetryableFormExample.zip",
+      "label": "Form validation and feedback / Save failure and retry",
+      "files": 28,
+      "bytes": 107167,
+      "sha256": "82f715bf4cb1964f560b58f62731fc5c45f9b78ea211eefda65bfb5fcabaa738"
+    },
+    {
+      "id": "form-feedback",
+      "variant": 2,
+      "entry": "ReadOnlyFormExample.tsx",
+      "archive": "ReadOnlyFormExample.zip",
+      "label": "Form validation and feedback / Read-only",
+      "files": 28,
+      "bytes": 107132,
+      "sha256": "6c764ad61cbd8d04ef6dd2e292a47154fc0d07301be3ea1aafb2c7e696678367"
+    },
+    {
+      "id": "search-selects",
+      "variant": 0,
+      "entry": "SearchSelectExample.tsx",
+      "archive": "SearchSelectExample.zip",
+      "label": "Search and multiselection / Search select",
+      "files": 30,
+      "bytes": 110361,
+      "sha256": "d35fcbe35896630e55a1e8d3638b3d30111691e7e9249bd6d9c63b538a102640"
+    },
+    {
+      "id": "search-selects",
+      "variant": 1,
+      "entry": "MultiSearchSelectExample.tsx",
+      "archive": "MultiSearchSelectExample.zip",
+      "label": "Search and multiselection / Multiple selection",
+      "files": 30,
+      "bytes": 110399,
+      "sha256": "057a1591af95686251a005dc5b91d6148b443880c2b57d55948a7d295f59349f"
+    },
+    {
+      "id": "search-selects",
+      "variant": 2,
+      "entry": "AsyncSearchSelectExample.tsx",
+      "archive": "AsyncSearchSelectExample.zip",
+      "label": "Search and multiselection / Asynchronous search and retry",
+      "files": 30,
+      "bytes": 110922,
+      "sha256": "4fc5790203ecabcd250ca66006a50b15461de63e78fa6f348404c4856126bb45"
+    },
+    {
+      "id": "notifications",
+      "variant": 0,
+      "entry": "NotificationActionsExample.tsx",
+      "archive": "NotificationActionsExample.zip",
+      "label": "Shared notifications / Success, failure, and retry",
+      "files": 23,
+      "bytes": 101607,
+      "sha256": "9aedc483eb0c930176ce6a3e2fe53590768f27ba7294ff51ceb0e06f4ec2cc99"
+    },
+    {
+      "id": "notifications",
+      "variant": 1,
+      "entry": "AsyncNotificationExample.tsx",
+      "archive": "AsyncNotificationExample.zip",
+      "label": "Shared notifications / Asynchronous processing",
+      "files": 23,
+      "bytes": 101531,
+      "sha256": "dc5a83b67a78a3c7d3ae7bc6b29e796187fb7c406246692be99b3b47c88fbacb"
+    },
+    {
+      "id": "notifications",
+      "variant": 2,
+      "entry": "UndoNotificationExample.tsx",
+      "archive": "UndoNotificationExample.zip",
+      "label": "Shared notifications / Undo",
+      "files": 23,
+      "bytes": 101365,
+      "sha256": "c25c2da995a14546cb3ff9ee06c6e20e89681b94cb44cf146465d2d0539c39e7"
+    },
+    {
+      "id": "content-states",
+      "variant": 0,
+      "entry": "EmptyContentExample.tsx",
+      "archive": "EmptyContentExample.zip",
+      "label": "Empty, loading, and error states / Empty state",
+      "files": 26,
+      "bytes": 103998,
+      "sha256": "1e403de15e5bffb87cae1d635fb3602e2f5a193a9a6d37223effe72dd8f66b8e"
+    },
+    {
+      "id": "content-states",
+      "variant": 1,
+      "entry": "LoadingContentExample.tsx",
+      "archive": "LoadingContentExample.zip",
+      "label": "Empty, loading, and error states / Loading",
+      "files": 26,
+      "bytes": 103941,
+      "sha256": "f94af8fe2526da478b913580d55a18d5c32ca15740aa8e81190473e9f73ee98c"
+    },
+    {
+      "id": "content-states",
+      "variant": 2,
+      "entry": "RetryableContentExample.tsx",
+      "archive": "RetryableContentExample.zip",
+      "label": "Empty, loading, and error states / Errors and retry",
+      "files": 26,
+      "bytes": 104026,
+      "sha256": "b43b92131b264d25a2d18d70d1017163dc88246fae43862b85c7bfea5c24a47c"
+    },
+    {
+      "id": "number-inputs",
+      "variant": 0,
+      "entry": "QuantityInputExample.tsx",
+      "archive": "QuantityInputExample.zip",
+      "label": "Numeric and currency input / Quantity and ranges",
+      "files": 30,
+      "bytes": 110096,
+      "sha256": "5e5d18f39d4953b154ca55a5554cbca0584ef6b9254a98940415f95fdb2f3f48"
+    },
+    {
+      "id": "number-inputs",
+      "variant": 1,
+      "entry": "CurrencyInputExample.tsx",
+      "archive": "CurrencyInputExample.zip",
+      "label": "Numeric and currency input / KRW amount",
+      "files": 30,
+      "bytes": 110064,
+      "sha256": "2750fb58b5e31eb7495ce43c1dce4ec6b0d545871f8d5a944bcf0232c13b4f14"
+    },
+    {
+      "id": "number-inputs",
+      "variant": 2,
+      "entry": "LocalizedDecimalInputExample.tsx",
+      "archive": "LocalizedDecimalInputExample.zip",
+      "label": "Numeric and currency input / Decimals and locale formats",
+      "files": 30,
+      "bytes": 110145,
+      "sha256": "e2e0944b23da412cc964f526b62559c1d14cd7b181727dff13a0e47e58d194e6"
+    }
+  ]
+}

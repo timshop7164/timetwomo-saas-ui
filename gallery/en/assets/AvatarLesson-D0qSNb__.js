@@ -1,0 +1,1 @@
+import{Jn as e,Xt as r}from"./index-BpnaWrk3.js";import{n,t}from"./avatar-DSaonb-N.js";var i=r();function a(){return i.jsxs(`div`,{className:`flex items-center gap-3`,children:[i.jsx(t,{"aria-label":e(`Alex Kim user`),children:i.jsx(n,{children:`K`})}),i.jsx(`span`,{children:`Alex Kim · Development team`})]})}export{a as default};

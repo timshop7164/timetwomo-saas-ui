@@ -1,0 +1,1 @@
+import{Xt as e,Yn as i}from"./index-DTJ1r7q-.js";import{a,n,t}from"./motion-helpers-DUzyC0W0.js";import{n as r}from"./MotionLab-BH4OM1l0.js";var o=e();function s({settings:e=r,playing:s=!0,compact:c=!1}){let l=a(e,s);return o.jsx(t,{state:l,compact:c,children:o.jsx(`div`,{className:`nf-clip-reveal`,children:o.jsx(n,{title:i(`오늘의 프로젝트`)})})})}export{s as default};

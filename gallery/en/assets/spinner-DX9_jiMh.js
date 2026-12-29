@@ -1,0 +1,1 @@
+import{Jn as e,Vn as i,Xt as n,qt as r}from"./index-BpnaWrk3.js";import{t}from"./loader-circle-DzeVqHOg.js";i();var a=n();function o({className:i,...n}){return a.jsx(t,{"data-slot":`spinner`,role:`status`,"aria-label":e(`Processing`),"aria-hidden":!1,className:r(`size-4 animate-spin motion-reduce:animate-none`,i),...n})}export{o as t};

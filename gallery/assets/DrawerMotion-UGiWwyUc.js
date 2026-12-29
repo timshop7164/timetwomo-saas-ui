@@ -1,0 +1,1 @@
+import{t}from"./motion-native-panel-Db4iLWfz.js";import{a,t as r}from"./motion-helpers-DUzyC0W0.js";import{n}from"./MotionLab-BH4OM1l0.js";import{Xt as i}from"./index-DTJ1r7q-.js";var e=i();function o({settings:i=n,playing:o=!0,compact:s=!1}){let c=a(i,o);return e.jsx(r,{state:c,compact:s,children:e.jsx(t,{state:c,compact:s,drawer:!0})})}export{o as default};

@@ -1,0 +1,1 @@
+import{Vn as e,Zn as t}from"./index-DTJ1r7q-.js";var n=t(e(),1);function r(){let[e,t]=n.useState(0),[r,i]=n.useState(!1);return n.useEffect(()=>{if(!r)return;let e=0,n=setInterval(()=>{e=Math.min(100,e+20),t(e),e===100&&(clearInterval(n),i(!1))},180);return()=>clearInterval(n)},[r]),{progress:e,running:r,start(){r||(t(0),i(!0))},reset(){i(!1),t(0)}}}export{r as t};
