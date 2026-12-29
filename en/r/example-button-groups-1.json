@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "example-button-groups-1",
+  "title": "Button group · Vertical zoom",
+  "description": "Set the boundaries and spacing of related actions at once. Button Group composition input button range selection validation notification",
+  "type": "registry:block",
+  "dependencies": [
+    "react",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "https://timshop7164.github.io/timetwomo-saas-ui/en/r/button.json",
+    "https://timshop7164.github.io/timetwomo-saas-ui/en/r/button-group.json"
+  ],
+  "files": [
+    {
+      "path": "examples/example-button-groups-1/ZoomButtonsExample.tsx",
+      "target": "@components/nfunction/example-button-groups-1/ZoomButtonsExample.tsx",
+      "type": "registry:component",
+      "content": "\"use client\"\n\n/** Button group · Vertical zoom\n * ZoomButtonsExample.tsxis the entry file for one selected example.\n * When shared logic, frame, CSS, or JSON files are listed, save them together.\n */\n\nimport { useState } from \"react\"\nimport { Minus, Plus } from \"lucide-react\"\nimport { Button } from \"@/components/ui/button\"\nimport { ButtonGroup, ButtonGroupText } from \"@/components/ui/button-group\"\nexport default function ZoomButtonsExample() {\n  const [zoom, setZoom] = useState(100)\n  return (\n    <section className=\"mx-auto grid w-full max-w-lg gap-5 p-4\">\n      <h2 className=\"text-lg font-semibold\">{\"Zoom\"}</h2>\n      {\n        <>\n          <ButtonGroup\n            orientation=\"vertical\"\n            aria-label=\"Preview zoom\"\n          >\n            <Button\n              type=\"button\"\n              variant=\"outline\"\n              disabled={zoom >= 150}\n              aria-label=\"Zoom in\"\n              onClick={() => setZoom(zoom + 25)}\n            >\n              <Plus aria-hidden=\"true\" />\n            </Button>\n            <ButtonGroupText aria-live=\"polite\">{zoom}%</ButtonGroupText>\n            <Button\n              type=\"button\"\n              variant=\"outline\"\n              disabled={zoom <= 50}\n              aria-label=\"Zoom out\"\n              onClick={() => setZoom(zoom - 25)}\n            >\n              <Minus aria-hidden=\"true\" />\n            </Button>\n          </ButtonGroup>\n          <p style={{ fontSize: \"calc(var(--font-16) * \" + zoom / 100 + \")\" }}>\n            A workspace built from small combinations.\n          </p>\n        </>\n      }\n      <p className=\"text-sm text-muted-foreground\">\n        Use Tab to reach each button. Connect real data changes to your application's callbacks.\n      </p>\n    </section>\n  )\n}\n"
+    }
+  ]
+}

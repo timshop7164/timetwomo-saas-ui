@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "example-button-groups-0",
+  "title": "Button group · Page navigation",
+  "description": "Set the boundaries and spacing of related actions at once. Button Group composition input button range selection validation notification",
+  "type": "registry:block",
+  "dependencies": [
+    "react",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "https://timshop7164.github.io/timetwomo-saas-ui/en/r/button.json",
+    "https://timshop7164.github.io/timetwomo-saas-ui/en/r/button-group.json"
+  ],
+  "files": [
+    {
+      "path": "examples/example-button-groups-0/PaginationButtonsExample.tsx",
+      "target": "@components/nfunction/example-button-groups-0/PaginationButtonsExample.tsx",
+      "type": "registry:component",
+      "content": "\"use client\"\n\n/** Button group · Page navigation\n * PaginationButtonsExample.tsxis the entry file for one selected example.\n * When shared logic, frame, CSS, or JSON files are listed, save them together.\n */\n\nimport { useState } from \"react\"\nimport { ChevronLeft, ChevronRight } from \"lucide-react\"\nimport { Button } from \"@/components/ui/button\"\nimport { ButtonGroup, ButtonGroupText } from \"@/components/ui/button-group\"\nexport default function PaginationButtonsExample() {\n  const [page, setPage] = useState(1)\n  return (\n    <section className=\"mx-auto grid w-full max-w-lg gap-5 p-4\">\n      <h2 className=\"text-lg font-semibold\">{\"Pagination\"}</h2>\n      {\n        <>\n          <ul className=\"grid gap-2\">\n            {Array.from({ length: 4 }, (_, index) => (\n              <li\n                key={index}\n                className=\"rounded-lg border p-3\"\n              >\n                Sample project {(page - 1) * 4 + index + 1}\n              </li>\n            ))}\n          </ul>\n          <ButtonGroup aria-label=\"Sample list pagination\">\n            <Button\n              type=\"button\"\n              variant=\"outline\"\n              disabled={page === 1}\n              aria-label=\"Previous page\"\n              onClick={() => setPage(page - 1)}\n            >\n              <ChevronLeft aria-hidden=\"true\" />\n            </Button>\n            <ButtonGroupText aria-live=\"polite\">{page} / 3</ButtonGroupText>\n            <Button\n              type=\"button\"\n              variant=\"outline\"\n              disabled={page === 3}\n              aria-label=\"Next page\"\n              onClick={() => setPage(page + 1)}\n            >\n              <ChevronRight aria-hidden=\"true\" />\n            </Button>\n          </ButtonGroup>\n        </>\n      }\n      <p className=\"text-sm text-muted-foreground\">\n        Use Tab to reach each button. Connect real data changes to your application's callbacks.\n      </p>\n    </section>\n  )\n}\n"
+    }
+  ]
+}

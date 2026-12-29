@@ -1,0 +1,35 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "example-search-selects-2",
+  "title": "Search & multi-select · Async search and retry",
+  "description": "Search, single and multiple selection, and the host's async search. search-selects search multi-select",
+  "type": "registry:block",
+  "dependencies": [
+    "react"
+  ],
+  "registryDependencies": [
+    "https://timshop7164.github.io/timetwomo-saas-ui/en/r/search-select.json",
+    "https://timshop7164.github.io/timetwomo-saas-ui/en/r/field.json",
+    "https://timshop7164.github.io/timetwomo-saas-ui/en/r/button.json"
+  ],
+  "files": [
+    {
+      "path": "examples/example-search-selects-2/AsyncSearchSelectExample.tsx",
+      "target": "@components/nfunction/example-search-selects-2/AsyncSearchSelectExample.tsx",
+      "type": "registry:component",
+      "content": "\"use client\"\n\n/** Search & multi-select · Async search and retry\n * AsyncSearchSelectExample.tsxis the entry file for one selected example.\n * When shared logic, frame, CSS, or JSON files are listed, save them together.\n */\n\nimport { useCallback, useId, useState } from \"react\"\nimport { SearchSelect, type SearchOption } from \"@/components/ui/search-select\"\nimport { Field, FieldLabel, FieldDescription } from \"@/components/ui/field\"\nimport { Button } from \"@/components/ui/button\"\nimport sampleData from \"./search-select-example.samples.json\"\nexport default function AsyncSearchSelectExample() {\n  const id = useId(),\n    [value, setValue] = useState<string | null>(null)\n  const [fail, setFail] = useState(false)\n  const loadOptions = useCallback(\n    async (query: string, signal: AbortSignal): Promise<SearchOption[]> => {\n      // Replace this memory demo with the host's authenticated API; forward signal to fetch.\n      await new Promise<void>((resolve, reject) => {\n        if (signal.aborted) {\n          reject(new DOMException(\"Aborted\", \"AbortError\"))\n          return\n        }\n        const timer = window.setTimeout(() => {\n          signal.removeEventListener(\"abort\", abort)\n          resolve()\n        }, 250)\n        function abort() {\n          window.clearTimeout(timer)\n          reject(new DOMException(\"Aborted\", \"AbortError\"))\n        }\n        signal.addEventListener(\"abort\", abort, { once: true })\n      })\n      if (fail) throw Error(\"Sample search failure\")\n      return sampleData.options.filter((option) =>\n        option.label.includes(query.trim()),\n      )\n    },\n    [fail],\n  )\n  return (\n    <div className=\"mx-auto grid w-full max-w-lg min-w-0 gap-4 p-4\">\n      {\n        <Button\n          variant=\"outline\"\n          aria-pressed={fail}\n          onClick={() => setFail((current) => !current)}\n        >\n          {fail ? \"Disable simulated failure\" : \"Simulate search failure\"}\n        </Button>\n      }\n      <Field>\n        <FieldLabel htmlFor={id}>{\"Owner\"}</FieldLabel>\n        {\n          <SearchSelect\n            id={id}\n            label=\"Owner\"\n            value={value}\n            onValueChange={setValue}\n            options={sampleData.options}\n            loadOptions={loadOptions}\n            aria-describedby={id + \"-hint\"}\n          />\n        }\n        <FieldDescription id={id + \"-hint\"}>\n          {\n            \"Searches memory instead of an external API. Each new search cancels the previous request.\"\n          }\n        </FieldDescription>\n      </Field>\n      <p\n        role=\"status\"\n        className=\"text-sm\"\n      >\n        Selected value: {value ?? \"None\"}\n      </p>\n    </div>\n  )\n}\n"
+    },
+    {
+      "path": "examples/example-search-selects-2/search-select-example.samples.json",
+      "target": "@components/nfunction/example-search-selects-2/search-select-example.samples.json",
+      "type": "registry:file",
+      "content": "{\n  \"options\": [\n    {\n      \"value\": \"jiwoo\",\n      \"label\": \"Jiwoo Kim\",\n      \"disabled\": false\n    },\n    {\n      \"value\": \"harin\",\n      \"label\": \"Harin Seo\",\n      \"disabled\": false\n    },\n    {\n      \"value\": \"minseo\",\n      \"label\": \"Minseo Lee\",\n      \"disabled\": false\n    },\n    {\n      \"value\": \"inactive\",\n      \"label\": \"Disabled owner\",\n      \"disabled\": true\n    }\n  ]\n}\n"
+    },
+    {
+      "path": "examples/example-search-selects-2/search-select-example.schema.json",
+      "target": "@components/nfunction/example-search-selects-2/search-select-example.schema.json",
+      "type": "registry:file",
+      "content": "{\n  \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n  \"title\": \"search-select-example samples\",\n  \"type\": \"object\",\n  \"additionalProperties\": false,\n  \"required\": [\n    \"options\"\n  ],\n  \"properties\": {\n    \"options\": {\n      \"type\": \"array\",\n      \"items\": {\n        \"type\": \"object\",\n        \"additionalProperties\": false,\n        \"required\": [\n          \"value\",\n          \"label\",\n          \"disabled\"\n        ],\n        \"properties\": {\n          \"value\": {\n            \"type\": \"string\"\n          },\n          \"label\": {\n            \"type\": \"string\"\n          },\n          \"disabled\": {\n            \"type\": \"boolean\"\n          }\n        }\n      }\n    }\n  }\n}\n"
+    }
+  ]
+}

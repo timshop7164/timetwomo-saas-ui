@@ -1,0 +1,1134 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "saas-ui-lab",
+  "homepage": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/#blocks",
+  "items": [
+    {
+      "name": "sidebar-layout",
+      "type": "registry:block",
+      "title": "SaaS Sidebar Layout",
+      "description": "Official shadcn Sidebar composition: groups, nested menus, links, widths, sides, variants and controlled collapse.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "sidebar",
+        "collapsible",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/saas-ui-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "src/components/saas-ui-lab/sidebar-layout.tsx",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/sidebar-layout.tsx"
+        },
+        {
+          "path": "src/components/saas-ui-lab/sidebar-layout.css",
+          "type": "registry:file",
+          "target": "@components/saas-ui-lab/sidebar-layout.css"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "login-form",
+      "type": "registry:block",
+      "title": "SaaS Login Form",
+      "description": "Accessible login UI with validation, password visibility and an async authentication callback.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "input",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/input-group.json",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/form-feedback.json",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/saas-ui-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "src/components/saas-ui-lab/login-form.tsx",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/login-form.tsx"
+        },
+        {
+          "path": "src/components/saas-ui-lab/login-form.css",
+          "type": "registry:file",
+          "target": "@components/saas-ui-lab/login-form.css"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "project-list",
+      "type": "registry:block",
+      "title": "SaaS Project List",
+      "description": "Controlled project table with filters, paging, selection, CSV, detail/editor dialogs and save/delete callbacks.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "input",
+        "dialog",
+        "sheet",
+        "select",
+        "checkbox",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/textarea.json",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/form-feedback.json",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/saas-ui-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "src/components/saas-ui-lab/project-list.tsx",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/project-list.tsx"
+        },
+        {
+          "path": "src/components/saas-ui-lab/project-list.css",
+          "type": "registry:file",
+          "target": "@components/saas-ui-lab/project-list.css"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "overview-dashboard",
+      "type": "registry:block",
+      "title": "SaaS Overview Dashboard",
+      "description": "Controlled metrics, SVG trend, activity feed and host refresh callbacks.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "card",
+        "select",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/form-feedback.json",
+        "checkbox",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/saas-ui-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "src/components/saas-ui-lab/overview-dashboard.tsx",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/overview-dashboard.tsx"
+        },
+        {
+          "path": "src/components/saas-ui-lab/overview-dashboard.css",
+          "type": "registry:file",
+          "target": "@components/saas-ui-lab/overview-dashboard.css"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "customer-manager",
+      "type": "registry:block",
+      "title": "SaaS Customer Manager",
+      "description": "Controlled customer list, contact details, filters, CSV and async create/edit/delete.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "input",
+        "dialog",
+        "sheet",
+        "select",
+        "checkbox",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/textarea.json",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/form-feedback.json",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/saas-ui-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "src/components/saas-ui-lab/customer-manager.tsx",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/customer-manager.tsx"
+        },
+        {
+          "path": "src/components/saas-ui-lab/customer-manager.css",
+          "type": "registry:file",
+          "target": "@components/saas-ui-lab/customer-manager.css"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "profile-settings",
+      "type": "registry:block",
+      "title": "SaaS Profile Settings",
+      "description": "Profile drafts, validation, async save, cancellation and external update protection.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "input",
+        "dialog",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/textarea.json",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/form-feedback.json",
+        "checkbox",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/saas-ui-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "src/components/saas-ui-lab/profile-settings.tsx",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/profile-settings.tsx"
+        },
+        {
+          "path": "src/components/saas-ui-lab/profile-settings.css",
+          "type": "registry:file",
+          "target": "@components/saas-ui-lab/profile-settings.css"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "team-management",
+      "type": "registry:block",
+      "title": "SaaS Team Management",
+      "description": "Team invites, role confirmation, member removal, self/last-admin safeguards and permission summaries.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "input",
+        "tabs",
+        "dialog",
+        "select",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/form-feedback.json",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/saas-ui-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "src/components/saas-ui-lab/team-management.tsx",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/team-management.tsx"
+        },
+        {
+          "path": "src/components/saas-ui-lab/team-management.css",
+          "type": "registry:file",
+          "target": "@components/saas-ui-lab/team-management.css"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "onboarding-flow",
+      "type": "registry:block",
+      "title": "SaaS Onboarding Flow",
+      "description": "Three-step onboarding, draft retention, review, async completion and continuation.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "input",
+        "progress",
+        "select",
+        "checkbox",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/form-feedback.json",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/saas-ui-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "src/components/saas-ui-lab/onboarding-flow.tsx",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/onboarding-flow.tsx"
+        },
+        {
+          "path": "src/components/saas-ui-lab/onboarding-flow.css",
+          "type": "registry:file",
+          "target": "@components/saas-ui-lab/onboarding-flow.css"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "workspace-settings",
+      "type": "registry:block",
+      "title": "SaaS Workspace Settings",
+      "description": "Arranges general, notification, and access-policy settings as tabs, a left menu, or one page.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "input",
+        "switch",
+        "dialog",
+        "select",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/form-feedback.json",
+        "checkbox",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/saas-ui-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "src/components/saas-ui-lab/workspace-settings.tsx",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/workspace-settings.tsx"
+        },
+        {
+          "path": "src/components/saas-ui-lab/workspace-settings.css",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/workspace-settings.css"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "file-manager",
+      "type": "registry:block",
+      "title": "SaaS File Manager",
+      "description": "Arranges file selection, upload, preview, renaming, and deletion as a list, cards, or split layout.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "input",
+        "dialog",
+        "progress",
+        "select",
+        "checkbox",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/form-feedback.json",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/saas-ui-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "src/components/saas-ui-lab/file-manager.tsx",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/file-manager.tsx"
+        },
+        {
+          "path": "src/components/saas-ui-lab/file-manager.css",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/file-manager.css"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "data-query-workbench",
+      "type": "registry:block",
+      "title": "SaaS Data Query Workbench",
+      "description": "A query screen combining compound filters, sticky headers, multicolumn results, selection, and export.",
+      "dependencies": [
+        "lucide-react",
+        "date-fns"
+      ],
+      "registryDependencies": [
+        "button",
+        "input",
+        "dialog",
+        "select",
+        "checkbox",
+        "calendar",
+        "popover",
+        "dropdown-menu",
+        "radio-group",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/input-group.json",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/button-group.json",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/form-feedback.json",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/saas-ui-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "src/components/saas-ui-lab/data-query-workbench.tsx",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/data-query-workbench.tsx"
+        },
+        {
+          "path": "src/components/saas-ui-lab/data-query-workbench.css",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/data-query-workbench.css"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "input-group",
+      "type": "registry:ui",
+      "title": "input-group",
+      "description": "SaaS UI Lab reusable input-group",
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "registryDependencies": [
+        "input",
+        "button",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/textarea.json"
+      ],
+      "files": [
+        {
+          "path": "src/components/ui/input-group.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "button-group",
+      "type": "registry:ui",
+      "title": "button-group",
+      "description": "SaaS UI Lab reusable button-group",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/ui/button-group.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "slider",
+      "type": "registry:ui",
+      "title": "slider",
+      "description": "SaaS UI Lab reusable slider",
+      "dependencies": [
+        "radix-ui"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/ui/slider.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "toggle",
+      "type": "registry:ui",
+      "title": "toggle",
+      "description": "SaaS UI Lab reusable toggle",
+      "dependencies": [
+        "radix-ui",
+        "class-variance-authority"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/ui/toggle.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "toggle-group",
+      "type": "registry:ui",
+      "title": "toggle-group",
+      "description": "SaaS UI Lab reusable toggle-group",
+      "dependencies": [
+        "radix-ui"
+      ],
+      "registryDependencies": [
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/toggle.json"
+      ],
+      "files": [
+        {
+          "path": "src/components/ui/toggle-group.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "field",
+      "type": "registry:ui",
+      "title": "field",
+      "description": "shadcn-compatible Field composition with semantic groups, orientations and error lists",
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "registryDependencies": [
+        "label",
+        "separator"
+      ],
+      "files": [
+        {
+          "path": "src/components/ui/field.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "form-feedback",
+      "type": "registry:ui",
+      "title": "form-feedback",
+      "description": "SaaS UI Lab reusable form-feedback",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "alert",
+        "button"
+      ],
+      "files": [
+        {
+          "path": "src/components/ui/form-feedback.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "textarea",
+      "type": "registry:ui",
+      "title": "Textarea",
+      "description": "Multiline input sharing the basic Input's theme and focus styling",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/ui/textarea.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "search-select",
+      "type": "registry:ui",
+      "title": "Search Select",
+      "description": "Connect searchable single/multiple selection to your asynchronous search handler.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "popover",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/form-feedback.json",
+        "input"
+      ],
+      "files": [
+        {
+          "path": "src/components/ui/search-select.tsx",
+          "type": "registry:ui",
+          "target": "@ui/search-select.tsx"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "notification-toaster",
+      "type": "registry:ui",
+      "title": "Notification Toaster",
+      "description": "Connect notification queues, dismissal, retry, and undo.",
+      "dependencies": [
+        "sonner@2.0.8"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/ui/notification-toaster.tsx",
+          "type": "registry:ui",
+          "target": "@ui/notification-toaster.tsx"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "content-state",
+      "type": "registry:ui",
+      "title": "Content State",
+      "description": "Shared empty, loading, and error states for data screens.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "skeleton",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/form-feedback.json"
+      ],
+      "files": [
+        {
+          "path": "src/components/ui/content-state.tsx",
+          "type": "registry:ui",
+          "target": "@ui/content-state.tsx"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "number-input",
+      "type": "registry:ui",
+      "title": "Number & Currency Input",
+      "description": "Separates display text from the numeric value and validates range/decimal places.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/input-group.json"
+      ],
+      "files": [
+        {
+          "path": "src/components/ui/number-input.tsx",
+          "type": "registry:ui",
+          "target": "@ui/number-input.tsx"
+        },
+        {
+          "path": "src/lib/numeric-input-utils.ts",
+          "type": "registry:lib",
+          "target": "@lib/numeric-input-utils.ts"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "pagination",
+      "title": "Pagination",
+      "description": "Composable page navigation with current-page semantics and native button or router-link composition.",
+      "dependencies": [
+        "lucide-react",
+        "radix-ui"
+      ],
+      "registryDependencies": [
+        "button"
+      ],
+      "type": "registry:ui",
+      "files": [
+        {
+          "path": "src/components/ui/pagination.tsx",
+          "type": "registry:ui",
+          "target": "@ui/pagination.tsx"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "breadcrumb",
+      "title": "Breadcrumb",
+      "description": "Accessible breadcrumb navigation with a current-page marker and composable links.",
+      "dependencies": [
+        "lucide-react",
+        "radix-ui"
+      ],
+      "registryDependencies": [],
+      "type": "registry:ui",
+      "files": [
+        {
+          "path": "src/components/ui/breadcrumb.tsx",
+          "type": "registry:ui",
+          "target": "@ui/breadcrumb.tsx"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "spinner",
+      "title": "Spinner",
+      "description": "Accessible loading indicator that respects reduced motion.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "type": "registry:ui",
+      "files": [
+        {
+          "path": "src/components/ui/spinner.tsx",
+          "type": "registry:ui",
+          "target": "@ui/spinner.tsx"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "saas-ui-tokens",
+      "type": "registry:style",
+      "title": "NFunction helper tokens",
+      "description": "Spacing and text scales used by installed blocks. Blocks load them automatically, and standard shadcn tokens and fonts are not changed.",
+      "files": [
+        {
+          "path": "src/components/saas-ui-lab/nfunction-tokens.css",
+          "type": "registry:file",
+          "target": "@components/saas-ui-lab/nfunction-tokens.css"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "saas-ui-theme",
+      "type": "registry:style",
+      "title": "Optional default theme",
+      "description": "The NFunction default theme, chosen explicitly for new projects without a shadcn theme. You do not need it if you already have a theme. After installing, import it after Tailwind in your main CSS.",
+      "files": [
+        {
+          "path": "src/theme.css",
+          "type": "registry:file",
+          "target": "src/theme.css"
+        },
+        {
+          "path": "LICENSE",
+          "type": "registry:file",
+          "target": "docs/nfunction/LICENSE"
+        },
+        {
+          "path": "SHADCN-LICENSE.md",
+          "type": "registry:file",
+          "target": "docs/nfunction/SHADCN-LICENSE.md"
+        },
+        {
+          "path": "THIRD-PARTY-NOTICES.md",
+          "type": "registry:file",
+          "target": "docs/nfunction/THIRD-PARTY-NOTICES.md"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "account-access",
+      "type": "registry:block",
+      "title": "SaaS Account Access",
+      "description": "Signup, email code verification and password recovery with host callbacks.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "input",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/saas-ui-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "src/components/saas-ui-lab/account-access.tsx",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/account-access.tsx"
+        },
+        {
+          "path": "src/components/saas-ui-lab/account-access.css",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/account-access.css"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "analytics-report",
+      "type": "registry:block",
+      "title": "SaaS Analytics Report",
+      "description": "Compare periods and metrics with charts, details, and CSV export.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "select",
+        "checkbox",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/overview-dashboard.json",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/saas-ui-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "src/components/saas-ui-lab/analytics-report.tsx",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/analytics-report.tsx"
+        },
+        {
+          "path": "src/components/saas-ui-lab/analytics-report.css",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/analytics-report.css"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "content-editor",
+      "type": "registry:block",
+      "title": "SaaS Content Editor",
+      "description": "Edit and preview Markdown, resolve version conflicts, and schedule publication.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "input",
+        "textarea",
+        "dialog",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/saas-ui-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "src/components/saas-ui-lab/content-editor.tsx",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/content-editor.tsx"
+        },
+        {
+          "path": "src/components/saas-ui-lab/content-editor.css",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/content-editor.css"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "content-manager",
+      "type": "registry:block",
+      "title": "SaaS Content Manager",
+      "description": "Search and edit drafts, scheduled, published, and archived content.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "input",
+        "select",
+        "checkbox",
+        "dialog",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/content-editor.json",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/saas-ui-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "src/components/saas-ui-lab/content-manager.tsx",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/content-manager.tsx"
+        },
+        {
+          "path": "src/components/saas-ui-lab/content-manager.css",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/content-manager.css"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "data-import",
+      "type": "registry:block",
+      "title": "SaaS Data Import",
+      "description": "Map CSV columns, validate rows, inspect errors, and review import results.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "input",
+        "select",
+        "checkbox",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/saas-ui-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "src/components/saas-ui-lab/data-import.tsx",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/data-import.tsx"
+        },
+        {
+          "path": "src/components/saas-ui-lab/data-import.css",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/data-import.css"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "log-viewer",
+      "type": "registry:block",
+      "title": "SaaS Log Viewer",
+      "description": "Search, filter, pause, and inspect logs or export them as CSV.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "input",
+        "select",
+        "checkbox",
+        "dialog",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/saas-ui-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "src/components/saas-ui-lab/log-viewer.tsx",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/log-viewer.tsx"
+        },
+        {
+          "path": "src/components/saas-ui-lab/log-viewer.css",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/log-viewer.css"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "notification-center",
+      "type": "registry:block",
+      "title": "SaaS Notification Center",
+      "description": "Controlled inbox with search, read filters, paging and confirmed deletion.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "input",
+        "checkbox",
+        "dialog",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/saas-ui-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "src/components/saas-ui-lab/notification-center.tsx",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/notification-center.tsx"
+        },
+        {
+          "path": "src/components/saas-ui-lab/notification-center.css",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/notification-center.css"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "server-monitor",
+      "type": "registry:block",
+      "title": "SaaS Server Monitor",
+      "description": "Review server status and CPU, memory, disk usage, and trends.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "input",
+        "select",
+        "checkbox",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/saas-ui-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "src/components/saas-ui-lab/server-monitor.tsx",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/server-monitor.tsx"
+        },
+        {
+          "path": "src/components/saas-ui-lab/server-monitor.css",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/server-monitor.css"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    },
+    {
+      "name": "subscription-billing",
+      "type": "registry:block",
+      "title": "SaaS Subscription Billing",
+      "description": "Controlled subscription plans, usage and invoice callbacks.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "dialog",
+        "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/r/saas-ui-tokens.json"
+      ],
+      "files": [
+        {
+          "path": "src/components/saas-ui-lab/subscription-billing.tsx",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/subscription-billing.tsx"
+        },
+        {
+          "path": "src/components/saas-ui-lab/subscription-billing.css",
+          "type": "registry:component",
+          "target": "@components/saas-ui-lab/subscription-billing.css"
+        }
+      ],
+      "meta": {
+        "license": "MIT",
+        "projectLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/LICENSE",
+        "thirdPartyNotices": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/THIRD-PARTY-NOTICES.md",
+        "shadcnLicense": "https://timshop7164.github.io/timetwomo-saas-ui/gallery/en/SHADCN-LICENSE.md"
+      }
+    }
+  ]
+}

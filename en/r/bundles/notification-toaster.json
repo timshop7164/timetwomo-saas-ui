@@ -1,0 +1,37 @@
+{
+  "format": "nfunction-registry-bundle-v1",
+  "name": "notification-toaster",
+  "sourceVersion": "0.1.0-beta.4",
+  "entry": null,
+  "includedItems": [
+    "ui-utils",
+    "notification-toaster"
+  ],
+  "dependencies": [
+    "clsx",
+    "react",
+    "sonner",
+    "sonner@2.0.8",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "src/lib/utils.ts",
+      "target": "@lib/utils.ts",
+      "type": "registry:lib",
+      "content": "import { clsx, type ClassValue } from 'clsx'\nimport { twMerge } from 'tailwind-merge'\nexport function cn(...inputs: ClassValue[]) { return twMerge(clsx(inputs)) }\n"
+    },
+    {
+      "path": "src/hooks/use-mobile.ts",
+      "target": "@hooks/use-mobile.ts",
+      "type": "registry:hook",
+      "content": "import * as React from \"react\"\n\nconst MOBILE_BREAKPOINT = 768\n\nexport function useIsMobile() {\n  const [isMobile, setIsMobile] = React.useState<boolean | undefined>(undefined)\n\n  React.useEffect(() => {\n    const mql = window.matchMedia(`(max-width: ${MOBILE_BREAKPOINT - 1}px)`)\n    const onChange = () => {\n      setIsMobile(window.innerWidth < MOBILE_BREAKPOINT)\n    }\n    mql.addEventListener(\"change\", onChange)\n    setIsMobile(window.innerWidth < MOBILE_BREAKPOINT)\n    return () => mql.removeEventListener(\"change\", onChange)\n  }, [])\n\n  return !!isMobile\n}\n"
+    },
+    {
+      "path": "src/components/ui/notification-toaster.tsx",
+      "target": "@ui/notification-toaster.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\"\n\nimport { Toaster, toast, type ToasterProps } from \"sonner\"\nimport { cn } from \"@/lib/utils\"\n\n/** Mount once per host application. Pass the host's resolved theme when it uses a custom theme switcher. */\nexport function NotificationToaster({\n  className,\n  toastOptions,\n  ...props\n}: ToasterProps) {\n  return (\n    <Toaster\n      closeButton\n      position=\"bottom-right\"\n      visibleToasts={3}\n      {...props}\n      className={cn(\"notification-toaster\", className)}\n      style={\n        {\n          \"--normal-bg\": \"var(--popover, var(--card))\",\n          \"--normal-text\": \"var(--popover-foreground, var(--foreground))\",\n          \"--normal-border\": \"var(--border)\",\n          \"--border-radius\": \"var(--radius)\",\n          ...props.style,\n        } as React.CSSProperties\n      }\n      toastOptions={{\n        ...toastOptions,\n        classNames: {\n          toast: \"font-sans\",\n          actionButton: \"min-h-11\",\n          cancelButton: \"min-h-11\",\n          ...toastOptions?.classNames,\n        },\n      }}\n    />\n  )\n}\nexport { toast }\n"
+    }
+  ]
+}

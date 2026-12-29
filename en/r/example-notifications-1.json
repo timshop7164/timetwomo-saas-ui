@@ -1,0 +1,34 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "example-notifications-1",
+  "title": "Notifications · Async progress",
+  "description": "Queue, dismiss, retry and undo for shared notifications. notifications",
+  "type": "registry:block",
+  "dependencies": [
+    "react"
+  ],
+  "registryDependencies": [
+    "https://timshop7164.github.io/timetwomo-saas-ui/en/r/button.json",
+    "https://timshop7164.github.io/timetwomo-saas-ui/en/r/notification-toaster.json"
+  ],
+  "files": [
+    {
+      "path": "examples/example-notifications-1/AsyncNotificationExample.tsx",
+      "target": "@components/nfunction/example-notifications-1/AsyncNotificationExample.tsx",
+      "type": "registry:component",
+      "content": "\"use client\"\n\n/** Notifications · Async progress\n * AsyncNotificationExample.tsxis the entry file for one selected example.\n * When shared logic, frame, CSS, or JSON files are listed, save them together.\n */\n\nimport { useEffect, useId, useState, useRef } from \"react\"\nimport { Button } from \"@/components/ui/button\"\nimport {\n  NotificationToaster,\n  toast,\n} from \"@/components/ui/notification-toaster\"\nimport sampleData from \"./notification-example.samples.json\"\nexport default function AsyncNotificationExample() {\n  const alive = useRef(true)\n  const id = useId(),\n    [busy, setBusy] = useState(false),\n    [message, setMessage] = useState(\"\")\n  useEffect(() => {\n    alive.current = true\n    return () => {\n      alive.current = false\n      toast.dismiss(id + \"-success\")\n      toast.dismiss(id + \"-error\")\n      toast.dismiss(id + \"-save\")\n    }\n  }, [id])\n  async function save() {\n    if (busy) return\n    setBusy(true)\n    toast.loading(sampleData.saving, { id: id + \"-save\", toasterId: id })\n    try {\n      await new Promise((resolve) => window.setTimeout(resolve, 500))\n      if (!alive.current) return\n      setMessage(sampleData.saved)\n      toast.success(sampleData.saved, { id: id + \"-save\", toasterId: id })\n    } finally {\n      if (alive.current) setBusy(false)\n    }\n  }\n  return (\n    <div className=\"grid min-w-0 gap-4 p-4\">\n      <p className=\"text-sm leading-6\">\n        Try the shared notification queue, dismissal, and actions. Connect real persistence through application callbacks.\n      </p>\n      {\n        <Button\n          className=\"justify-self-start\"\n          disabled={busy}\n          onClick={() => void save()}\n        >\n          {busy ? \"Saving…\" : \"Async save notification\"}\n        </Button>\n      }\n      <p\n        role=\"status\"\n        className=\"text-sm\"\n      >\n        {message}\n      </p>\n      <NotificationToaster\n        id={id}\n        theme=\"system\"\n        duration={4000}\n        containerAriaLabel=\"Work notifications\"\n      />\n    </div>\n  )\n}\n"
+    },
+    {
+      "path": "examples/example-notifications-1/notification-example.samples.json",
+      "target": "@components/nfunction/example-notifications-1/notification-example.samples.json",
+      "type": "registry:file",
+      "content": "{\n  \"saved\": \"Saved.\",\n  \"failed\": \"Could not save. Please try again.\",\n  \"saving\": \"Saving.\",\n  \"deleted\": \"Sample item deleted.\",\n  \"restored\": \"Sample item restored.\"\n}\n"
+    },
+    {
+      "path": "examples/example-notifications-1/notification-example.schema.json",
+      "target": "@components/nfunction/example-notifications-1/notification-example.schema.json",
+      "type": "registry:file",
+      "content": "{\n  \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n  \"title\": \"notification-example samples\",\n  \"type\": \"object\",\n  \"additionalProperties\": false,\n  \"required\": [\n    \"saved\",\n    \"failed\",\n    \"saving\",\n    \"deleted\",\n    \"restored\"\n  ],\n  \"properties\": {\n    \"saved\": {\n      \"type\": \"string\"\n    },\n    \"failed\": {\n      \"type\": \"string\"\n    },\n    \"saving\": {\n      \"type\": \"string\"\n    },\n    \"deleted\": {\n      \"type\": \"string\"\n    },\n    \"restored\": {\n      \"type\": \"string\"\n    }\n  }\n}\n"
+    }
+  ]
+}

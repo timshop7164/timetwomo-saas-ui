@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "example-toggle-groups-1",
+  "title": "Toggle group · Multiple formats",
+  "description": "Express single and multiple selection clearly. Toggle Group composition input button range selection validation notification",
+  "type": "registry:block",
+  "dependencies": [
+    "react",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "https://timshop7164.github.io/timetwomo-saas-ui/en/r/toggle-group.json"
+  ],
+  "files": [
+    {
+      "path": "examples/example-toggle-groups-1/TextFormattingTogglesExample.tsx",
+      "target": "@components/nfunction/example-toggle-groups-1/TextFormattingTogglesExample.tsx",
+      "type": "registry:component",
+      "content": "\"use client\"\n\n/** Toggle group · Multiple formats\n * TextFormattingTogglesExample.tsxis the entry file for one selected example.\n * When shared logic, frame, CSS, or JSON files are listed, save them together.\n */\n\nimport { useState } from \"react\"\nimport { Bold, Italic, Underline } from \"lucide-react\"\nimport { ToggleGroup, ToggleGroupItem } from \"@/components/ui/toggle-group\"\nexport default function TextFormattingTogglesExample() {\n  const [align, setAlign] = useState(\"left\"),\n    [format, setFormat] = useState<string[]>([])\n  return (\n    <section className=\"mx-auto grid w-full max-w-lg gap-5 p-4\">\n      <h2 className=\"text-lg font-semibold\">{\"Multiple formatting selection\"}</h2>\n      {\n        <ToggleGroup\n          type=\"multiple\"\n          value={format}\n          onValueChange={setFormat}\n          variant=\"outline\"\n          aria-label=\"Text formatting\"\n        >\n          <ToggleGroupItem\n            value=\"bold\"\n            aria-label=\"Bold\"\n          >\n            <Bold aria-hidden=\"true\" />\n          </ToggleGroupItem>\n          <ToggleGroupItem\n            value=\"italic\"\n            aria-label=\"Italic\"\n          >\n            <Italic aria-hidden=\"true\" />\n          </ToggleGroupItem>\n          <ToggleGroupItem\n            value=\"underline\"\n            aria-label=\"Underline\"\n          >\n            <Underline aria-hidden=\"true\" />\n          </ToggleGroupItem>\n        </ToggleGroup>\n      }\n      <p\n        className=\"rounded-lg border p-4\"\n        style={{\n          textAlign: align as \"left\" | \"center\" | \"right\",\n          fontWeight: format.includes(\"bold\") ? 700 : 400,\n          fontStyle: format.includes(\"italic\") ? \"italic\" : \"normal\",\n          textDecoration: format.includes(\"underline\") ? \"underline\" : \"none\",\n        }}\n      >\n        Create your team's next idea together.\n      </p>\n      <p role=\"status\">\n        {format.length\n          ? \"Selected formatting: \" + format.join(\", \")\n          : \"No formatting selected\"}\n      </p>\n      <p className=\"text-sm text-muted-foreground\">\n        Move with arrow keys and select with Space. Single alignment always keeps one selection.\n      </p>\n    </section>\n  )\n}\n"
+    }
+  ]
+}

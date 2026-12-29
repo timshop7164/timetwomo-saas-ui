@@ -1,0 +1,24 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "example-button-groups-2",
+  "title": "Button group · Split save menu",
+  "description": "Set the boundaries and spacing of related actions at once. Button Group composition input button range selection validation notification",
+  "type": "registry:block",
+  "dependencies": [
+    "react",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "https://timshop7164.github.io/timetwomo-saas-ui/en/r/button.json",
+    "https://timshop7164.github.io/timetwomo-saas-ui/en/r/button-group.json",
+    "https://timshop7164.github.io/timetwomo-saas-ui/en/r/dropdown-menu.json"
+  ],
+  "files": [
+    {
+      "path": "examples/example-button-groups-2/SplitSaveButtonExample.tsx",
+      "target": "@components/nfunction/example-button-groups-2/SplitSaveButtonExample.tsx",
+      "type": "registry:component",
+      "content": "\"use client\"\n\n/** Button group · Split save menu\n * SplitSaveButtonExample.tsxis the entry file for one selected example.\n * When shared logic, frame, CSS, or JSON files are listed, save them together.\n */\n\nimport { useState } from \"react\"\nimport { ChevronDown } from \"lucide-react\"\nimport { Button } from \"@/components/ui/button\"\nimport { ButtonGroup } from \"@/components/ui/button-group\"\nimport {\n  DropdownMenu,\n  DropdownMenuTrigger,\n  DropdownMenuContent,\n  DropdownMenuItem,\n} from \"@/components/ui/dropdown-menu\"\nexport default function SplitSaveButtonExample() {\n  const [message, setMessage] = useState(\"\")\n  return (\n    <section className=\"mx-auto grid w-full max-w-lg gap-5 p-4\">\n      <h2 className=\"text-lg font-semibold\">{\"Save action\"}</h2>\n      {\n        <>\n          <ButtonGroup aria-label=\"Save document\">\n            <Button\n              type=\"button\"\n              variant=\"outline\"\n              onClick={() => setMessage(\"Draft saved in screen memory.\")}\n            >\n              Save draft\n            </Button>\n            <DropdownMenu>\n              <DropdownMenuTrigger asChild>\n                <Button\n                  type=\"button\"\n                  variant=\"outline\"\n                  size=\"icon\"\n                  aria-label=\"Other save actions\"\n                >\n                  <ChevronDown aria-hidden=\"true\" />\n                </Button>\n              </DropdownMenuTrigger>\n              <DropdownMenuContent\n                align=\"end\"\n                collisionPadding={16}\n              >\n                <DropdownMenuItem\n                  onSelect={() =>\n                    setMessage(\"Saved a copy in screen memory.\")\n                  }\n                >\n                  Save a copy\n                </DropdownMenuItem>\n                <DropdownMenuItem disabled>Publish to server</DropdownMenuItem>\n              </DropdownMenuContent>\n            </DropdownMenu>\n          </ButtonGroup>\n          <p role=\"status\">{message || \"Choose a save action.\"}</p>\n        </>\n      }\n      <p className=\"text-sm text-muted-foreground\">\n        Use Tab to reach each button. Connect real data changes to your application's callbacks.\n      </p>\n    </section>\n  )\n}\n"
+    }
+  ]
+}

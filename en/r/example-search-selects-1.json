@@ -1,0 +1,34 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "example-search-selects-1",
+  "title": "Search & multi-select · Multi-select",
+  "description": "Search, single and multiple selection, and the host's async search. search-selects search multi-select",
+  "type": "registry:block",
+  "dependencies": [
+    "react"
+  ],
+  "registryDependencies": [
+    "https://timshop7164.github.io/timetwomo-saas-ui/en/r/search-select.json",
+    "https://timshop7164.github.io/timetwomo-saas-ui/en/r/field.json"
+  ],
+  "files": [
+    {
+      "path": "examples/example-search-selects-1/MultiSearchSelectExample.tsx",
+      "target": "@components/nfunction/example-search-selects-1/MultiSearchSelectExample.tsx",
+      "type": "registry:component",
+      "content": "\"use client\"\n\n/** Search & multi-select · Multi-select\n * MultiSearchSelectExample.tsxis the entry file for one selected example.\n * When shared logic, frame, CSS, or JSON files are listed, save them together.\n */\n\nimport { useId, useState } from \"react\"\nimport { SearchSelect } from \"@/components/ui/search-select\"\nimport { Field, FieldLabel, FieldDescription } from \"@/components/ui/field\"\nimport sampleData from \"./search-select-example.samples.json\"\nexport default function MultiSearchSelectExample() {\n  const id = useId(),\n    [values, setValues] = useState<string[]>([])\n  return (\n    <div className=\"mx-auto grid w-full max-w-lg min-w-0 gap-4 p-4\">\n      <Field>\n        <FieldLabel htmlFor={id}>{\"Contributing owners\"}</FieldLabel>\n        {\n          <SearchSelect\n            id={id}\n            label=\"Contributing owners\"\n            multiple\n            value={values}\n            onValueChange={setValues}\n            options={sampleData.options}\n            aria-describedby={id + \"-hint\"}\n          />\n        }\n        <FieldDescription id={id + \"-hint\"}>\n          {\n            \"Search, navigate with arrow keys, and select with Enter. Escape closes the popup and restores focus.\"\n          }\n        </FieldDescription>\n      </Field>\n      <p\n        role=\"status\"\n        className=\"text-sm\"\n      >\n        Selected value: {values.join(\", \") || \"None\"}\n      </p>\n    </div>\n  )\n}\n"
+    },
+    {
+      "path": "examples/example-search-selects-1/search-select-example.samples.json",
+      "target": "@components/nfunction/example-search-selects-1/search-select-example.samples.json",
+      "type": "registry:file",
+      "content": "{\n  \"options\": [\n    {\n      \"value\": \"jiwoo\",\n      \"label\": \"Jiwoo Kim\",\n      \"disabled\": false\n    },\n    {\n      \"value\": \"harin\",\n      \"label\": \"Harin Seo\",\n      \"disabled\": false\n    },\n    {\n      \"value\": \"minseo\",\n      \"label\": \"Minseo Lee\",\n      \"disabled\": false\n    },\n    {\n      \"value\": \"inactive\",\n      \"label\": \"Disabled owner\",\n      \"disabled\": true\n    }\n  ]\n}\n"
+    },
+    {
+      "path": "examples/example-search-selects-1/search-select-example.schema.json",
+      "target": "@components/nfunction/example-search-selects-1/search-select-example.schema.json",
+      "type": "registry:file",
+      "content": "{\n  \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n  \"title\": \"search-select-example samples\",\n  \"type\": \"object\",\n  \"additionalProperties\": false,\n  \"required\": [\n    \"options\"\n  ],\n  \"properties\": {\n    \"options\": {\n      \"type\": \"array\",\n      \"items\": {\n        \"type\": \"object\",\n        \"additionalProperties\": false,\n        \"required\": [\n          \"value\",\n          \"label\",\n          \"disabled\"\n        ],\n        \"properties\": {\n          \"value\": {\n            \"type\": \"string\"\n          },\n          \"label\": {\n            \"type\": \"string\"\n          },\n          \"disabled\": {\n            \"type\": \"boolean\"\n          }\n        }\n      }\n    }\n  }\n}\n"
+    }
+  ]
+}

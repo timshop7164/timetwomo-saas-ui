@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "example-toggle-groups-2",
+  "title": "Toggle group · Vertical and disabled",
+  "description": "Express single and multiple selection clearly. Toggle Group composition input button range selection validation notification",
+  "type": "registry:block",
+  "dependencies": [
+    "react",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "https://timshop7164.github.io/timetwomo-saas-ui/en/r/toggle-group.json"
+  ],
+  "files": [
+    {
+      "path": "examples/example-toggle-groups-2/DisabledVerticalTogglesExample.tsx",
+      "target": "@components/nfunction/example-toggle-groups-2/DisabledVerticalTogglesExample.tsx",
+      "type": "registry:component",
+      "content": "\"use client\"\n\n/** Toggle group · Vertical and disabled\n * DisabledVerticalTogglesExample.tsxis the entry file for one selected example.\n * When shared logic, frame, CSS, or JSON files are listed, save them together.\n */\n\nimport { useState } from \"react\"\nimport { AlignCenter, AlignLeft, AlignRight } from \"lucide-react\"\nimport { ToggleGroup, ToggleGroupItem } from \"@/components/ui/toggle-group\"\nexport default function DisabledVerticalTogglesExample() {\n  const [align, setAlign] = useState(\"left\"),\n    [format, setFormat] = useState<string[]>([])\n  const labels = {\n    left: \"Left alignment\",\n    center: \"Center alignment\",\n    right: \"Right alignment\",\n  }\n  return (\n    <section className=\"mx-auto grid w-full max-w-lg gap-5 p-4\">\n      <h2 className=\"text-lg font-semibold\">{\"Vertical alignment tools\"}</h2>\n      {\n        <ToggleGroup\n          type=\"single\"\n          value={align}\n          onValueChange={(next) => {\n            if (next) setAlign(next)\n          }}\n          orientation={\"vertical\"}\n          spacing={0}\n          variant=\"outline\"\n          aria-label=\"Paragraph alignment\"\n        >\n          <ToggleGroupItem\n            value=\"left\"\n            aria-label={labels.left}\n          >\n            <AlignLeft aria-hidden=\"true\" />\n          </ToggleGroupItem>\n          <ToggleGroupItem\n            value=\"center\"\n            aria-label={labels.center}\n          >\n            <AlignCenter aria-hidden=\"true\" />\n          </ToggleGroupItem>\n          <ToggleGroupItem\n            value=\"right\"\n            disabled={true}\n            aria-label={labels.right}\n          >\n            <AlignRight aria-hidden=\"true\" />\n          </ToggleGroupItem>\n        </ToggleGroup>\n      }\n      <p\n        className=\"rounded-lg border p-4\"\n        style={{\n          textAlign: align as \"left\" | \"center\" | \"right\",\n          fontWeight: format.includes(\"bold\") ? 700 : 400,\n          fontStyle: format.includes(\"italic\") ? \"italic\" : \"normal\",\n          textDecoration: format.includes(\"underline\") ? \"underline\" : \"none\",\n        }}\n      >\n        Create your team's next idea together.\n      </p>\n      <p role=\"status\">{labels[align as keyof typeof labels]}</p>\n      <p className=\"text-sm text-muted-foreground\">\n        Move with arrow keys and select with Space. Single alignment always keeps one selection.\n      </p>\n    </section>\n  )\n}\n"
+    }
+  ]
+}

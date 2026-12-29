@@ -1,0 +1,34 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "example-input-groups-2",
+  "title": "Input group · Note with character count",
+  "description": "Combine icons, buttons and hints into one input. Input Group composition input button range selection validation notification",
+  "type": "registry:block",
+  "dependencies": [
+    "react"
+  ],
+  "registryDependencies": [
+    "https://timshop7164.github.io/timetwomo-saas-ui/en/r/input-group.json",
+    "https://timshop7164.github.io/timetwomo-saas-ui/en/r/field.json"
+  ],
+  "files": [
+    {
+      "path": "examples/example-input-groups-2/MemoInputGroupExample.tsx",
+      "target": "@components/nfunction/example-input-groups-2/MemoInputGroupExample.tsx",
+      "type": "registry:component",
+      "content": "\"use client\"\n\n/** Input group · Note with character count\n * MemoInputGroupExample.tsxis the entry file for one selected example.\n * When shared logic, frame, CSS, or JSON files are listed, save them together.\n */\n\nimport sampleData from \"./input-group-example.samples.json\"\nimport { useId, useState } from \"react\"\nimport {\n  InputGroup,\n  InputGroupAddon,\n  InputGroupText,\n  InputGroupTextarea,\n} from \"@/components/ui/input-group\"\nimport { Field, FieldLabel, FieldDescription } from \"@/components/ui/field\"\nexport default function MemoInputGroupExample() {\n  const id = useId()\n  const [value, setValue] = useState(\"\"),\n    [visible, setVisible] = useState(false)\n  const projects = structuredClone(sampleData.projects)\n  const results = projects.filter((name) => name.includes(value.trim()))\n  return (\n    <section className=\"mx-auto grid w-full max-w-lg gap-5 p-4\">\n      <Field>\n        <FieldLabel htmlFor={id}>{\"Team notes\"}</FieldLabel>\n        <InputGroup\n          aria-label={\"Enter a note\"}\n          onBlur={(event) => {\n            if (!event.currentTarget.contains(event.relatedTarget))\n              setVisible(false)\n          }}\n        >\n          {\n            <InputGroupTextarea\n              id={id}\n              value={value}\n              maxLength={280}\n              aria-describedby={id + \"-hint\"}\n              onChange={(event) => setValue(event.target.value)}\n              placeholder=\"Enter a note to share with your team.\"\n            />\n          }\n\n          <InputGroupAddon align={\"block-end\"}>\n            {<InputGroupText>{value.length}/280 characters</InputGroupText>}\n          </InputGroupAddon>\n        </InputGroup>\n        <FieldDescription id={id + \"-hint\"}>\n          {\"Maximum 280 characters. Stored only in screen memory.\"}\n        </FieldDescription>\n      </Field>\n    </section>\n  )\n}\n"
+    },
+    {
+      "path": "examples/example-input-groups-2/input-group-example.samples.json",
+      "target": "@components/nfunction/example-input-groups-2/input-group-example.samples.json",
+      "type": "registry:file",
+      "content": "{\n  \"projects\": [\n    \"Customer dashboard\",\n    \"Brand guidelines\",\n    \"Mobile app\"\n  ]\n}\n"
+    },
+    {
+      "path": "examples/example-input-groups-2/input-group-example.schema.json",
+      "target": "@components/nfunction/example-input-groups-2/input-group-example.schema.json",
+      "type": "registry:file",
+      "content": "{\n  \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n  \"title\": \"input-group-example preview samples\",\n  \"type\": \"object\",\n  \"additionalProperties\": false,\n  \"required\": [\n    \"projects\"\n  ],\n  \"properties\": {\n    \"projects\": {\n      \"type\": \"array\",\n      \"items\": {\n        \"type\": \"string\"\n      }\n    }\n  }\n}\n"
+    }
+  ]
+}

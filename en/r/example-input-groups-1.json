@@ -1,0 +1,35 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "example-input-groups-1",
+  "title": "Input group · Show password",
+  "description": "Combine icons, buttons and hints into one input. Input Group composition input button range selection validation notification",
+  "type": "registry:block",
+  "dependencies": [
+    "react",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "https://timshop7164.github.io/timetwomo-saas-ui/en/r/input-group.json",
+    "https://timshop7164.github.io/timetwomo-saas-ui/en/r/field.json"
+  ],
+  "files": [
+    {
+      "path": "examples/example-input-groups-1/PasswordInputGroupExample.tsx",
+      "target": "@components/nfunction/example-input-groups-1/PasswordInputGroupExample.tsx",
+      "type": "registry:component",
+      "content": "\"use client\"\n\n/** Input group · Show password\n * PasswordInputGroupExample.tsxis the entry file for one selected example.\n * When shared logic, frame, CSS, or JSON files are listed, save them together.\n */\n\nimport sampleData from \"./input-group-example.samples.json\"\nimport { useId, useState } from \"react\"\nimport { Eye, EyeOff } from \"lucide-react\"\nimport {\n  InputGroup,\n  InputGroupAddon,\n  InputGroupButton,\n  InputGroupInput,\n} from \"@/components/ui/input-group\"\nimport { Field, FieldLabel, FieldDescription } from \"@/components/ui/field\"\nexport default function PasswordInputGroupExample() {\n  const id = useId()\n  const [value, setValue] = useState(\"\"),\n    [visible, setVisible] = useState(false)\n  const projects = structuredClone(sampleData.projects)\n  const results = projects.filter((name) => name.includes(value.trim()))\n  return (\n    <section className=\"mx-auto grid w-full max-w-lg gap-5 p-4\">\n      <Field>\n        <FieldLabel htmlFor={id}>{\"Sample password\"}</FieldLabel>\n        <InputGroup\n          aria-label={\"Enter password\"}\n          onBlur={(event) => {\n            if (!event.currentTarget.contains(event.relatedTarget))\n              setVisible(false)\n          }}\n        >\n          {\n            <InputGroupInput\n              id={id}\n              value={value}\n              type={!visible ? \"password\" : \"text\"}\n              autoComplete=\"off\"\n              aria-describedby={id + \"-hint\"}\n              onChange={(event) => setValue(event.target.value)}\n              placeholder={\"Test string\"}\n            />\n          }\n\n          <InputGroupAddon align={\"inline-end\"}>\n            {\n              <InputGroupButton\n                aria-label={visible ? \"Hide password\" : \"Show password\"}\n                aria-pressed={visible}\n                aria-controls={id}\n                onClick={() => setVisible(!visible)}\n              >\n                {visible ? (\n                  <EyeOff aria-hidden=\"true\" />\n                ) : (\n                  <Eye aria-hidden=\"true\" />\n                )}\n              </InputGroupButton>\n            }\n          </InputGroupAddon>\n        </InputGroup>\n        <FieldDescription id={id + \"-hint\"}>\n          {\n            \"Hides the password again when focus leaves the input group. Use a test string instead of a real password.\"\n          }\n        </FieldDescription>\n      </Field>\n    </section>\n  )\n}\n"
+    },
+    {
+      "path": "examples/example-input-groups-1/input-group-example.samples.json",
+      "target": "@components/nfunction/example-input-groups-1/input-group-example.samples.json",
+      "type": "registry:file",
+      "content": "{\n  \"projects\": [\n    \"Customer dashboard\",\n    \"Brand guidelines\",\n    \"Mobile app\"\n  ]\n}\n"
+    },
+    {
+      "path": "examples/example-input-groups-1/input-group-example.schema.json",
+      "target": "@components/nfunction/example-input-groups-1/input-group-example.schema.json",
+      "type": "registry:file",
+      "content": "{\n  \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n  \"title\": \"input-group-example preview samples\",\n  \"type\": \"object\",\n  \"additionalProperties\": false,\n  \"required\": [\n    \"projects\"\n  ],\n  \"properties\": {\n    \"projects\": {\n      \"type\": \"array\",\n      \"items\": {\n        \"type\": \"string\"\n      }\n    }\n  }\n}\n"
+    }
+  ]
+}
