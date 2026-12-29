@@ -1,0 +1,82 @@
+name: Publish public npm Registry
+on:
+  workflow_dispatch:
+    inputs:
+      stage:
+        description: first only for an empty Registry; later additions, then full after 10 minutes
+        type: choice
+        options: [first, additions, full]
+        default: additions
+permissions:
+  contents: write
+concurrency:
+  group: public-pages
+  cancel-in-progress: false
+env:
+  PACKAGE_VERSION: 0.1.0-beta.4
+  # work/mcp-release/verification.json, "integrity"
+  NFUNCTION_PACKAGE_INTEGRITY: sha512-aLK5E7LcbW3kd5X3mGBRtfV9a7ywTKeiKwXafz3wdHhpWdrNvJUFp/Yo2zHdSWTHmPHoxc3P8pnNKNWR/KhFZg==
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Build the Registry from the published package and verify all bundles
+        run: |
+          npm pack "@timetwomo/saas-ui-mcp@$PACKAGE_VERSION" --ignore-scripts --pack-destination "$RUNNER_TEMP" --silent
+          archive="$RUNNER_TEMP/timetwomo-saas-ui-mcp-$PACKAGE_VERSION.tgz"
+          test "sha512-$(openssl dgst -sha512 -binary "$archive" | base64 -w0)" = "$NFUNCTION_PACKAGE_INTEGRITY"
+          tar -xzf "$archive" -C "$RUNNER_TEMP"
+          node publish-registry.mjs "$RUNNER_TEMP/package" "$RUNNER_TEMP/public-registry" registry-brand-policy.json
+      - name: Compare with the public Registry
+        run: |
+          if [ "${{ inputs.stage }}" = first ]; then
+            status=$(curl -s -o /dev/null -w '%{http_code}' https://timshop7164.github.io/timetwomo-saas-ui/r/registry.json)
+            test "$status" = 404 || { echo "A Registry is already public ($status). Use additions and full."; exit 1; }
+          else
+            node plan-registry-update.mjs "$RUNNER_TEMP/public-registry" "$RUNNER_TEMP/additions"
+          fi
+      - name: Install into new and existing shadcn projects
+        run: |
+          tools="$RUNNER_TEMP/registry-test-tools"
+          npm install --prefix "$tools" --ignore-scripts --no-audit --no-fund \
+            "@timetwomo/saas-ui-mcp@$PACKAGE_VERSION" shadcn@4.24.1 playwright@1.64.1 \
+            react@19.2.6 react-dom@19.2.6 radix-ui@1.6.7 class-variance-authority@0.7.1 \
+            clsx@2.1.1 tailwind-merge@3.6.0 lucide-react@1.31.0 \
+            typescript@5.9.3 vite@8.4.6 tailwindcss@4.2.1 @tailwindcss/postcss@4.2.1 \
+            @types/react@19.2.14 @types/react-dom@19.2.3
+          node "$tools/node_modules/playwright/cli.js" install --with-deps --only-shell chromium
+          node verify-registry-shadcn.mjs "$RUNNER_TEMP/public-registry" "$tools"
+      - name: Refuse the full publish until the added files are public
+        if: inputs.stage == 'full'
+        run: |
+          test -z "$(find "$RUNNER_TEMP/additions" -name '*.json' 2>/dev/null)" || node --input-type=module -e '
+          import { readdirSync } from "node:fs";
+          for (const file of readdirSync(process.argv[1] + "/r").filter(f => f.endsWith(".json"))) {
+            const url = "https://timshop7164.github.io/timetwomo-saas-ui/r/" + file;
+            const { status } = await fetch(url);
+            if (status !== 200) throw Error("Run stage additions first, then wait 10 minutes. " + url + " " + status);
+          }' "$RUNNER_TEMP/additions"
+      - name: Publish
+        run: |
+          source="$RUNNER_TEMP/${{ inputs.stage == 'additions' && 'additions' || 'public-registry' }}"
+          test -d "$source"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if git ls-remote --exit-code --heads origin gh-pages >/dev/null; then
+            git fetch origin gh-pages
+            git worktree add --detach "$RUNNER_TEMP/registry-deploy" FETCH_HEAD
+          else
+            git worktree add --detach "$RUNNER_TEMP/registry-deploy" HEAD
+            git -C "$RUNNER_TEMP/registry-deploy" switch --orphan gh-pages
+          fi
+          rsync -a --exclude=.git "$source/" "$RUNNER_TEMP/registry-deploy/"
+          cd "$RUNNER_TEMP/registry-deploy"
+          git add --all
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Publish public npm UI Registry (${{ inputs.stage }})"
+          git push origin HEAD:gh-pages

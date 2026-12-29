@@ -1,0 +1,37 @@
+name: Publish the gallery site
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: public-pages
+  cancel-in-progress: false
+env:
+  # "sha256" printed by npm run package:site
+  SITE_SHA256: REPLACE_WITH_REVIEWED_SHA256
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify the reviewed site and that its Registry is public
+        run: |
+          echo "$SITE_SHA256  public-site.zip" | sha256sum --check
+          unzip -q public-site.zip -d "$RUNNER_TEMP/site"
+          test -f "$RUNNER_TEMP/site/index.html"
+          test -f "$RUNNER_TEMP/site/en/index.html"
+          curl -sf -o /dev/null https://timshop7164.github.io/timetwomo-saas-ui/r/registry.json
+      - name: Publish
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git fetch origin gh-pages
+          git worktree add --detach "$RUNNER_TEMP/site-deploy" FETCH_HEAD
+          mkdir -p "$RUNNER_TEMP/site-deploy/gallery"
+          rsync -a --delete "$RUNNER_TEMP/site/" "$RUNNER_TEMP/site-deploy/gallery/"
+          cd "$RUNNER_TEMP/site-deploy"
+          git add --all
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Publish the gallery site'
+          git push origin HEAD:gh-pages
