@@ -1,0 +1,199 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>입력 그룹 · 검색과 지우기 — NFunction 사용법</title><style>body{font:16px/1.6 system-ui;max-width:1000px;margin:auto;padding:24px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.6 monospace}</style><p><a href="../../r/bundles/example-input-groups-0.json" download="nfunction-example-input-groups-0-bundle.json">원본 JSON 다운로드</a></p><article><pre># NFunction — 입력 그룹 · 검색과 지우기
+
+ID: example-input-groups-0
+
+Input Group 아이콘·버튼·도움말을 하나의 입력으로 조합합니다. Input Group 조합 입력 버튼 범위 선택 검증 알림
+
+## 설치
+
+React·TypeScript·Tailwind v4 프로젝트에서 NFunction 전용 도구로 설치하세요. 기존 shadcn 프로젝트는 components.json의 경로·별칭을 자동으로 사용합니다. 이 파일이 없으면 먼저 npx @timetwomo/saas-ui-mcp@0.1.0-beta.4 init 으로 timetwomo-saas-ui.json을 만들고 경로·별칭을 맞추세요. add 명령에 --dry-run을 붙이면 변경 파일만 확인합니다. 사용자 수정 파일은 보호하며 --overwrite를 명시할 때만 백업 후 교체합니다. update 명령은 선택한 패키지 버전을 재적용합니다. 유료 API 호출은 없습니다.
+
+```
+npx @timetwomo/saas-ui-mcp@0.1.0-beta.4 add example-input-groups-0
+```
+
+Registry: https://timshop7164.github.io/timetwomo-saas-ui/r/example-input-groups-0.json
+
+TSX·CSS·지원 파일을 함께 설치합니다. @components·@ui·@lib·@hooks는 timetwomo-saas-ui.json의 경로·별칭입니다. src/theme.css를 호스트의 전역 CSS에서 import하여 공통 디자인 토큰을 적용하세요. 기존 테마와 충돌하면 차이를 확인하고 병합하세요.
+
+## 사용 예제
+
+아래 첫 TSX를 페이지에서 import해 렌더링하거나 기존 페이지에 연결하세요. 공개 기본 설정이며 라우터·데이터·API는 호스트에서 연결합니다.
+
+### SearchInputGroupExample.tsx
+
+설치 위치: @components/nfunction/example-input-groups-0/SearchInputGroupExample.tsx
+
+```
+&quot;use client&quot;
+
+/** 입력 그룹 · 검색과 지우기
+ * SearchInputGroupExample.tsx는 선택한 예제 하나의 진입 파일입니다.
+ * 공통 구현·공통 화면 틀·CSS·JSON이 표시되면 함께 저장하세요.
+ */
+
+import sampleData from &quot;./input-group-example.samples.json&quot;
+import { useId, useState } from &quot;react&quot;
+import { Search, X } from &quot;lucide-react&quot;
+import {
+  InputGroup,
+  InputGroupAddon,
+  InputGroupButton,
+  InputGroupInput,
+} from &quot;@/components/ui/input-group&quot;
+import { Field, FieldLabel, FieldDescription } from &quot;@/components/ui/field&quot;
+export default function SearchInputGroupExample() {
+  const id = useId()
+  const [value, setValue] = useState(&quot;&quot;),
+    [visible, setVisible] = useState(false)
+  const projects = structuredClone(sampleData.projects)
+  const results = projects.filter((name) =&gt; name.includes(value.trim()))
+  return (
+    &lt;section className=&quot;mx-auto grid w-full max-w-lg gap-5 p-4&quot;&gt;
+      &lt;Field&gt;
+        &lt;FieldLabel htmlFor={id}&gt;{&quot;프로젝트 검색&quot;}&lt;/FieldLabel&gt;
+        &lt;InputGroup
+          aria-label={&quot;프로젝트 검색&quot;}
+          onBlur={(event) =&gt; {
+            if (!event.currentTarget.contains(event.relatedTarget))
+              setVisible(false)
+          }}
+        &gt;
+          {
+            &lt;InputGroupInput
+              id={id}
+              value={value}
+              type={&quot;text&quot;}
+              autoComplete=&quot;off&quot;
+              aria-describedby={id + &quot;-hint&quot;}
+              onChange={(event) =&gt; setValue(event.target.value)}
+              placeholder={&quot;프로젝트 이름&quot;}
+            /&gt;
+          }
+          {
+            &lt;InputGroupAddon&gt;
+              &lt;Search aria-hidden=&quot;true&quot; /&gt;
+            &lt;/InputGroupAddon&gt;
+          }
+          &lt;InputGroupAddon align={&quot;inline-end&quot;}&gt;
+            {
+              &lt;InputGroupButton
+                disabled={!value}
+                aria-label=&quot;검색어 지우기&quot;
+                onClick={() =&gt; {
+                  setValue(&quot;&quot;)
+                  document.getElementById(id)?.focus()
+                }}
+              &gt;
+                &lt;X aria-hidden=&quot;true&quot; /&gt;
+              &lt;/InputGroupButton&gt;
+            }
+          &lt;/InputGroupAddon&gt;
+        &lt;/InputGroup&gt;
+        &lt;FieldDescription id={id + &quot;-hint&quot;}&gt;
+          {
+            &quot;샘플 프로젝트만 검색합니다. 실제 검색은 사용하는 서비스에 연결하세요.&quot;
+          }
+        &lt;/FieldDescription&gt;
+      &lt;/Field&gt;
+      {
+        &lt;&gt;
+          &lt;p role=&quot;status&quot;&gt;{results.length}개 결과&lt;/p&gt;
+          &lt;ul className=&quot;grid gap-2&quot;&gt;
+            {results.map((name) =&gt; (
+              &lt;li
+                key={name}
+                className=&quot;rounded-lg border p-3&quot;
+              &gt;
+                {name}
+              &lt;/li&gt;
+            ))}
+          &lt;/ul&gt;
+        &lt;/&gt;
+      }
+    &lt;/section&gt;
+  )
+}
+
+```
+
+### input-group-example.samples.json
+
+설치 위치: @components/nfunction/example-input-groups-0/input-group-example.samples.json
+
+```
+{
+  &quot;projects&quot;: [
+    &quot;고객 대시보드&quot;,
+    &quot;브랜드 가이드&quot;,
+    &quot;모바일 앱&quot;
+  ]
+}
+
+```
+
+### input-group-example.schema.json
+
+설치 위치: @components/nfunction/example-input-groups-0/input-group-example.schema.json
+
+```
+{
+  &quot;$schema&quot;: &quot;https://json-schema.org/draft/2020-12/schema&quot;,
+  &quot;title&quot;: &quot;input-group-example preview samples&quot;,
+  &quot;type&quot;: &quot;object&quot;,
+  &quot;additionalProperties&quot;: false,
+  &quot;required&quot;: [
+    &quot;projects&quot;
+  ],
+  &quot;properties&quot;: {
+    &quot;projects&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;items&quot;: {
+        &quot;type&quot;: &quot;string&quot;
+      }
+    }
+  }
+}
+
+```
+
+## Props 및 사용 계약
+
+```
+
+```
+
+## 설치 파일
+
+- @components/nfunction/example-input-groups-0/SearchInputGroupExample.tsx
+- @components/nfunction/example-input-groups-0/input-group-example.samples.json
+- @components/nfunction/example-input-groups-0/input-group-example.schema.json
+
+MCP 없이도 위 설치 명령과 예제로 사용할 수 있습니다. 실제 실행하지 않은 검사를 통과했다고 말하지 마세요.
+
+원본 버전: @timetwomo/saas-ui-mcp@0.1.0-beta.4 (MIT).
+
+## 원본 묶음
+
+https://timshop7164.github.io/timetwomo-saas-ui/r/bundles/example-input-groups-0.json
+
+TSX·CSS·JSON·테마·공통 UI를 한 파일에서 받습니다. dependencies에 나열된 외부 런타임 패키지는 프로젝트에 준비되어 있어야 합니다.
+
+## ChatGPT 수정 묶음 미리보기·적용
+
+원본 묶음 JSON을 ChatGPT에 첨부하고 원하는 변경을 요청하세요. 원본의 format, name, sourceVersion, entry, includedItems, dependencies, files의 경로와 메타데이터를 유지하고, 요청한 files[].content만 바꾼 전체 JSON을 nfunction-example-input-groups-0-modified-bundle.json 파일로 돌려달라고 요청하세요.
+
+받은 JSON을 대상 프로젝트 폴더에 저장한 다음 아래 명령으로 변경 파일을 미리 확인하세요. 파일명이 다르면 실제 파일명으로 바꾸세요.
+
+```
+npx @timetwomo/saas-ui-mcp@0.1.0-beta.4 apply-bundle &quot;nfunction-example-input-groups-0-modified-bundle.json&quot;
+```
+
+확인한 뒤 출력의 review 값으로 REVIEW_CODE를 바꿔 실행하세요.
+
+```
+npx @timetwomo/saas-ui-mcp@0.1.0-beta.4 apply-bundle &quot;nfunction-example-input-groups-0-modified-bundle.json&quot; --confirm REVIEW_CODE
+```
+
+기존 수정과 충돌하면 적용이 중단됩니다. 교체하는 파일은 .timetwomo-saas-ui/backups/에 백업됩니다. 미리보기 후 파일이나 JSON을 바꿨다면 다시 미리 보세요. 적용에 MCP 연결이나 AI 호출은 필요하지 않습니다. 전용 도구는 현재 Registry 원본 버전 0.1.0-beta.4을 지원합니다.
+</pre></article></html>

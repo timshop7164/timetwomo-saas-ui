@@ -1,0 +1,65 @@
+{
+  "format": "nfunction-registry-bundle-v1",
+  "name": "example-notifications-0",
+  "sourceVersion": "0.1.0-beta.4",
+  "entry": "@components/nfunction/example-notifications-0/NotificationActionsExample.tsx",
+  "includedItems": [
+    "ui-utils",
+    "button",
+    "notification-toaster",
+    "example-notifications-0"
+  ],
+  "dependencies": [
+    "class-variance-authority",
+    "clsx",
+    "radix-ui",
+    "react",
+    "sonner",
+    "sonner@2.0.8",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "src/lib/utils.ts",
+      "target": "@lib/utils.ts",
+      "type": "registry:lib",
+      "content": "import { clsx, type ClassValue } from 'clsx'\nimport { twMerge } from 'tailwind-merge'\nexport function cn(...inputs: ClassValue[]) { return twMerge(clsx(inputs)) }\n"
+    },
+    {
+      "path": "src/hooks/use-mobile.ts",
+      "target": "@hooks/use-mobile.ts",
+      "type": "registry:hook",
+      "content": "import * as React from \"react\"\n\nconst MOBILE_BREAKPOINT = 768\n\nexport function useIsMobile() {\n  const [isMobile, setIsMobile] = React.useState<boolean | undefined>(undefined)\n\n  React.useEffect(() => {\n    const mql = window.matchMedia(`(max-width: ${MOBILE_BREAKPOINT - 1}px)`)\n    const onChange = () => {\n      setIsMobile(window.innerWidth < MOBILE_BREAKPOINT)\n    }\n    mql.addEventListener(\"change\", onChange)\n    setIsMobile(window.innerWidth < MOBILE_BREAKPOINT)\n    return () => mql.removeEventListener(\"change\", onChange)\n  }, [])\n\n  return !!isMobile\n}\n"
+    },
+    {
+      "path": "src/components/ui/button.tsx",
+      "target": "@ui/button.tsx",
+      "type": "registry:ui",
+      "content": "import * as React from \"react\"\nimport { cva, type VariantProps } from \"class-variance-authority\"\nimport { cn } from \"@/lib/utils\"\nimport { Slot } from \"radix-ui\"\n\nconst buttonVariants = cva(\n  \"inline-flex shrink-0 items-center justify-center gap-2 rounded-lg text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4\",\n  {\n    variants: {\n      variant: {\n        default: \"bg-primary text-primary-foreground hover:bg-primary/90\",\n        destructive:\n          \"bg-destructive text-white hover:bg-destructive/90 focus-visible:ring-destructive/20 dark:bg-destructive/60 dark:focus-visible:ring-destructive/40\",\n        outline:\n          \"border border-input bg-background shadow-xs hover:bg-accent hover:text-accent-foreground dark:border-input dark:bg-input/30 dark:hover:bg-input/50\",\n        secondary:\n          \"border border-border bg-secondary text-secondary-foreground hover:bg-secondary/80\",\n        ghost:\n          \"hover:bg-accent hover:text-accent-foreground dark:hover:bg-accent/50\",\n        link: \"text-primary underline underline-offset-4 hover:decoration-2\",\n      },\n      size: {\n        default: \"h-9 px-4 py-2 has-[>svg]:px-3\",\n        xs: \"h-6 gap-1 rounded-md px-2 text-xs has-[>svg]:px-1.5 [&_svg:not([class*='size-'])]:size-3\",\n        sm: \"h-8 gap-1.5 rounded-md px-3 has-[>svg]:px-2.5\",\n        lg: \"h-10 rounded-md px-6 has-[>svg]:px-4\",\n        icon: \"size-9\",\n        \"icon-xs\": \"size-6 rounded-md [&_svg:not([class*='size-'])]:size-3\",\n        \"icon-sm\": \"size-8\",\n        \"icon-lg\": \"size-10\",\n      },\n    },\n    defaultVariants: {\n      variant: \"default\",\n      size: \"default\",\n    },\n  }\n)\n\nfunction Button({\n  className,\n  variant = \"default\",\n  size = \"default\",\n  asChild = false,\n  ...props\n}: React.ComponentProps<\"button\"> &\n  VariantProps<typeof buttonVariants> & {\n    asChild?: boolean\n  }) {\n  const Comp = asChild ? Slot.Root : \"button\"\n\n  return (\n    <Comp\n      data-slot=\"button\"\n      data-variant={variant}\n      data-size={size}\n      className={cn(buttonVariants({ variant, size, className }))}\n      {...props}\n    />\n  )\n}\n\nexport { Button, buttonVariants }\n"
+    },
+    {
+      "path": "src/components/ui/notification-toaster.tsx",
+      "target": "@ui/notification-toaster.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\"\n\nimport { Toaster, toast, type ToasterProps } from \"sonner\"\nimport { cn } from \"@/lib/utils\"\n\n/** Mount once per host application. Pass the host's resolved theme when it uses a custom theme switcher. */\nexport function NotificationToaster({\n  className,\n  toastOptions,\n  ...props\n}: ToasterProps) {\n  return (\n    <Toaster\n      closeButton\n      position=\"bottom-right\"\n      visibleToasts={3}\n      {...props}\n      className={cn(\"notification-toaster\", className)}\n      style={\n        {\n          \"--normal-bg\": \"var(--popover, var(--card))\",\n          \"--normal-text\": \"var(--popover-foreground, var(--foreground))\",\n          \"--normal-border\": \"var(--border)\",\n          \"--border-radius\": \"var(--radius)\",\n          ...props.style,\n        } as React.CSSProperties\n      }\n      toastOptions={{\n        ...toastOptions,\n        classNames: {\n          toast: \"font-sans\",\n          actionButton: \"min-h-11\",\n          cancelButton: \"min-h-11\",\n          ...toastOptions?.classNames,\n        },\n      }}\n    />\n  )\n}\nexport { toast }\n"
+    },
+    {
+      "path": "examples/example-notifications-0/NotificationActionsExample.tsx",
+      "target": "@components/nfunction/example-notifications-0/NotificationActionsExample.tsx",
+      "type": "registry:component",
+      "content": "\"use client\"\n\n/** 공통 알림 · 성공·실패·재시도\n * NotificationActionsExample.tsx는 선택한 예제 하나의 진입 파일입니다.\n * 공통 구현·공통 화면 틀·CSS·JSON이 표시되면 함께 저장하세요.\n */\n\nimport { useEffect, useId, useState, useRef } from \"react\"\nimport { Button } from \"@/components/ui/button\"\nimport {\n  NotificationToaster,\n  toast,\n} from \"@/components/ui/notification-toaster\"\nimport sampleData from \"./notification-example.samples.json\"\nexport default function NotificationActionsExample() {\n  const alive = useRef(true)\n  const id = useId(),\n    [busy, setBusy] = useState(false),\n    [message, setMessage] = useState(\"\")\n  useEffect(() => {\n    alive.current = true\n    return () => {\n      alive.current = false\n      toast.dismiss(id + \"-success\")\n      toast.dismiss(id + \"-error\")\n      toast.dismiss(id + \"-save\")\n    }\n  }, [id])\n  async function save() {\n    if (busy) return\n    setBusy(true)\n    toast.loading(sampleData.saving, { id: id + \"-save\", toasterId: id })\n    try {\n      await new Promise((resolve) => window.setTimeout(resolve, 500))\n      if (!alive.current) return\n      setMessage(sampleData.saved)\n      toast.success(sampleData.saved, { id: id + \"-save\", toasterId: id })\n    } finally {\n      if (alive.current) setBusy(false)\n    }\n  }\n  return (\n    <div className=\"grid min-w-0 gap-4 p-4\">\n      <p className=\"text-sm leading-6\">\n        공통 알림의 대기열·닫기·동작을 확인합니다. 실제 저장은 호스트 콜백으로\n        연결하세요.\n      </p>\n      {\n        <div className=\"flex flex-wrap gap-3\">\n          <Button\n            onClick={() =>\n              toast.success(sampleData.saved, {\n                id: id + \"-success\",\n                toasterId: id,\n              })\n            }\n          >\n            성공 알림\n          </Button>\n          <Button\n            variant=\"outline\"\n            onClick={() =>\n              toast.error(sampleData.failed, {\n                id: id + \"-error\",\n                toasterId: id,\n                duration: Infinity,\n                action: { label: \"다시 시도\", onClick: () => void save() },\n              })\n            }\n          >\n            실패와 재시도\n          </Button>\n        </div>\n      }\n      <p\n        role=\"status\"\n        className=\"text-sm\"\n      >\n        {message}\n      </p>\n      <NotificationToaster\n        id={id}\n        theme=\"system\"\n        duration={4000}\n        containerAriaLabel=\"업무 알림\"\n      />\n    </div>\n  )\n}\n"
+    },
+    {
+      "path": "examples/example-notifications-0/notification-example.samples.json",
+      "target": "@components/nfunction/example-notifications-0/notification-example.samples.json",
+      "type": "registry:file",
+      "content": "{\n  \"saved\": \"저장했습니다.\",\n  \"failed\": \"저장하지 못했습니다. 다시 시도해 주세요.\",\n  \"saving\": \"저장 중입니다.\",\n  \"deleted\": \"샘플 항목을 삭제했습니다.\",\n  \"restored\": \"샘플 항목을 되돌렸습니다.\"\n}\n"
+    },
+    {
+      "path": "examples/example-notifications-0/notification-example.schema.json",
+      "target": "@components/nfunction/example-notifications-0/notification-example.schema.json",
+      "type": "registry:file",
+      "content": "{\n  \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n  \"title\": \"notification-example samples\",\n  \"type\": \"object\",\n  \"additionalProperties\": false,\n  \"required\": [\n    \"saved\",\n    \"failed\",\n    \"saving\",\n    \"deleted\",\n    \"restored\"\n  ],\n  \"properties\": {\n    \"saved\": {\n      \"type\": \"string\"\n    },\n    \"failed\": {\n      \"type\": \"string\"\n    },\n    \"saving\": {\n      \"type\": \"string\"\n    },\n    \"deleted\": {\n      \"type\": \"string\"\n    },\n    \"restored\": {\n      \"type\": \"string\"\n    }\n  }\n}\n"
+    }
+  ]
+}

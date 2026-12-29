@@ -1,0 +1,52 @@
+{
+  "format": "nfunction-registry-bundle-v1",
+  "name": "example-toggle-groups-0",
+  "sourceVersion": "0.1.0-beta.4",
+  "entry": "@components/nfunction/example-toggle-groups-0/SingleViewToggleExample.tsx",
+  "includedItems": [
+    "ui-utils",
+    "toggle",
+    "toggle-group",
+    "example-toggle-groups-0"
+  ],
+  "dependencies": [
+    "class-variance-authority",
+    "clsx",
+    "lucide-react",
+    "radix-ui",
+    "react",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "src/lib/utils.ts",
+      "target": "@lib/utils.ts",
+      "type": "registry:lib",
+      "content": "import { clsx, type ClassValue } from 'clsx'\nimport { twMerge } from 'tailwind-merge'\nexport function cn(...inputs: ClassValue[]) { return twMerge(clsx(inputs)) }\n"
+    },
+    {
+      "path": "src/hooks/use-mobile.ts",
+      "target": "@hooks/use-mobile.ts",
+      "type": "registry:hook",
+      "content": "import * as React from \"react\"\n\nconst MOBILE_BREAKPOINT = 768\n\nexport function useIsMobile() {\n  const [isMobile, setIsMobile] = React.useState<boolean | undefined>(undefined)\n\n  React.useEffect(() => {\n    const mql = window.matchMedia(`(max-width: ${MOBILE_BREAKPOINT - 1}px)`)\n    const onChange = () => {\n      setIsMobile(window.innerWidth < MOBILE_BREAKPOINT)\n    }\n    mql.addEventListener(\"change\", onChange)\n    setIsMobile(window.innerWidth < MOBILE_BREAKPOINT)\n    return () => mql.removeEventListener(\"change\", onChange)\n  }, [])\n\n  return !!isMobile\n}\n"
+    },
+    {
+      "path": "src/components/ui/toggle.tsx",
+      "target": "@ui/toggle.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\"\n\nimport * as React from \"react\"\nimport { Toggle as TogglePrimitive } from \"radix-ui\"\nimport { cva, type VariantProps } from \"class-variance-authority\"\nimport { cn } from \"@/lib/utils\"\n\nconst toggleVariants = cva(\n  \"inline-flex shrink-0 items-center justify-center gap-2 rounded-lg text-sm font-medium outline-none transition-colors hover:bg-muted focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 data-[state=on]:bg-primary data-[state=on]:text-primary-foreground [&_svg]:size-4\",\n  { variants: {\n    variant: { default: \"border border-transparent\", outline: \"border border-input bg-transparent\" },\n    size: { default: \"min-h-11 min-w-11 px-3\", sm: \"h-9 min-w-9 px-2\", lg: \"h-12 min-w-12 px-4\" },\n  }, defaultVariants: { variant: \"default\", size: \"default\" } }\n)\n\nfunction Toggle({ className, variant, size, ...props }: React.ComponentProps<typeof TogglePrimitive.Root> & VariantProps<typeof toggleVariants>) {\n  return <TogglePrimitive.Root data-slot=\"toggle\" className={cn(toggleVariants({ variant, size }), className)} {...props}/>\n}\nexport { Toggle, toggleVariants }\n"
+    },
+    {
+      "path": "src/components/ui/toggle-group.tsx",
+      "target": "@ui/toggle-group.tsx",
+      "type": "registry:ui",
+      "content": "\"use client\"\n\nimport * as React from \"react\"\nimport { ToggleGroup as ToggleGroupPrimitive } from \"radix-ui\"\nimport { type VariantProps } from \"class-variance-authority\"\nimport { cn } from \"@/lib/utils\"\nimport { toggleVariants } from \"@/components/ui/toggle\"\n\ntype Appearance = VariantProps<typeof toggleVariants>\nconst ToggleGroupContext = React.createContext<Appearance>({ variant: \"default\", size: \"default\" })\n\nfunction ToggleGroup({ className, variant = \"default\", size = \"default\", spacing = 2, orientation = \"horizontal\", style, children, ...props }: React.ComponentProps<typeof ToggleGroupPrimitive.Root> & Appearance & { spacing?: number }) {\n  const gap = Number.isFinite(spacing) ? Math.max(0, spacing) : 2\n  return <ToggleGroupPrimitive.Root {...props} data-slot=\"toggle-group\" data-spacing={gap} orientation={orientation}\n    className={cn(\"inline-flex max-w-full flex-wrap items-center\", orientation === \"vertical\" && \"flex-col items-stretch\", gap === 0 && (orientation === \"vertical\" ? \"[&>*:not(:first-child)]:-mt-px [&>*:not(:first-child)]:rounded-t-none [&>*:not(:last-child)]:rounded-b-none\" : \"[&>*:not(:first-child)]:-ms-px [&>*:not(:first-child)]:rounded-s-none [&>*:not(:last-child)]:rounded-e-none\"), className)}\n    style={{ gap: gap * 4, ...style }}>\n    <ToggleGroupContext.Provider value={{ variant, size }}>{children}</ToggleGroupContext.Provider>\n  </ToggleGroupPrimitive.Root>\n}\n\nfunction ToggleGroupItem({ className, variant, size, ...props }: React.ComponentProps<typeof ToggleGroupPrimitive.Item> & Appearance) {\n  const context = React.useContext(ToggleGroupContext)\n  return <ToggleGroupPrimitive.Item data-slot=\"toggle-group-item\" className={cn(toggleVariants({ variant: variant ?? context.variant, size: size ?? context.size }), \"focus-visible:z-10\", className)} {...props}/>\n}\nexport { ToggleGroup, ToggleGroupItem }\n"
+    },
+    {
+      "path": "examples/example-toggle-groups-0/SingleViewToggleExample.tsx",
+      "target": "@components/nfunction/example-toggle-groups-0/SingleViewToggleExample.tsx",
+      "type": "registry:component",
+      "content": "\"use client\"\n\n/** 토글 그룹 · 단일 선택\n * SingleViewToggleExample.tsx는 선택한 예제 하나의 진입 파일입니다.\n * 공통 구현·공통 화면 틀·CSS·JSON이 표시되면 함께 저장하세요.\n */\n\nimport { useState } from \"react\"\nimport { AlignCenter, AlignLeft, AlignRight } from \"lucide-react\"\nimport { ToggleGroup, ToggleGroupItem } from \"@/components/ui/toggle-group\"\nexport default function SingleViewToggleExample() {\n  const [align, setAlign] = useState(\"left\"),\n    [format, setFormat] = useState<string[]>([])\n  const labels = {\n    left: \"왼쪽 정렬\",\n    center: \"가운데 정렬\",\n    right: \"오른쪽 정렬\",\n  }\n  return (\n    <section className=\"mx-auto grid w-full max-w-lg gap-5 p-4\">\n      <h2 className=\"text-lg font-semibold\">{\"단일 정렬 선택\"}</h2>\n      {\n        <ToggleGroup\n          type=\"single\"\n          value={align}\n          onValueChange={(next) => {\n            if (next) setAlign(next)\n          }}\n          orientation={\"horizontal\"}\n          spacing={2}\n          variant=\"outline\"\n          aria-label=\"문단 정렬\"\n        >\n          <ToggleGroupItem\n            value=\"left\"\n            aria-label={labels.left}\n          >\n            <AlignLeft aria-hidden=\"true\" />\n          </ToggleGroupItem>\n          <ToggleGroupItem\n            value=\"center\"\n            aria-label={labels.center}\n          >\n            <AlignCenter aria-hidden=\"true\" />\n          </ToggleGroupItem>\n          <ToggleGroupItem\n            value=\"right\"\n            disabled={false}\n            aria-label={labels.right}\n          >\n            <AlignRight aria-hidden=\"true\" />\n          </ToggleGroupItem>\n        </ToggleGroup>\n      }\n      <p\n        className=\"rounded-lg border p-4\"\n        style={{\n          textAlign: align as \"left\" | \"center\" | \"right\",\n          fontWeight: format.includes(\"bold\") ? 700 : 400,\n          fontStyle: format.includes(\"italic\") ? \"italic\" : \"normal\",\n          textDecoration: format.includes(\"underline\") ? \"underline\" : \"none\",\n        }}\n      >\n        팀의 다음 아이디어를 함께 만듭니다.\n      </p>\n      <p role=\"status\">{labels[align as keyof typeof labels]}</p>\n      <p className=\"text-sm text-muted-foreground\">\n        방향키로 이동하고 Space로 선택합니다. 단일 정렬은 항상 한 항목을\n        유지합니다.\n      </p>\n    </section>\n  )\n}\n"
+    }
+  ]
+}

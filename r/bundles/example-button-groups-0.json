@@ -1,0 +1,52 @@
+{
+  "format": "nfunction-registry-bundle-v1",
+  "name": "example-button-groups-0",
+  "sourceVersion": "0.1.0-beta.4",
+  "entry": "@components/nfunction/example-button-groups-0/PaginationButtonsExample.tsx",
+  "includedItems": [
+    "ui-utils",
+    "button",
+    "button-group",
+    "example-button-groups-0"
+  ],
+  "dependencies": [
+    "class-variance-authority",
+    "clsx",
+    "lucide-react",
+    "radix-ui",
+    "react",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "path": "src/lib/utils.ts",
+      "target": "@lib/utils.ts",
+      "type": "registry:lib",
+      "content": "import { clsx, type ClassValue } from 'clsx'\nimport { twMerge } from 'tailwind-merge'\nexport function cn(...inputs: ClassValue[]) { return twMerge(clsx(inputs)) }\n"
+    },
+    {
+      "path": "src/hooks/use-mobile.ts",
+      "target": "@hooks/use-mobile.ts",
+      "type": "registry:hook",
+      "content": "import * as React from \"react\"\n\nconst MOBILE_BREAKPOINT = 768\n\nexport function useIsMobile() {\n  const [isMobile, setIsMobile] = React.useState<boolean | undefined>(undefined)\n\n  React.useEffect(() => {\n    const mql = window.matchMedia(`(max-width: ${MOBILE_BREAKPOINT - 1}px)`)\n    const onChange = () => {\n      setIsMobile(window.innerWidth < MOBILE_BREAKPOINT)\n    }\n    mql.addEventListener(\"change\", onChange)\n    setIsMobile(window.innerWidth < MOBILE_BREAKPOINT)\n    return () => mql.removeEventListener(\"change\", onChange)\n  }, [])\n\n  return !!isMobile\n}\n"
+    },
+    {
+      "path": "src/components/ui/button.tsx",
+      "target": "@ui/button.tsx",
+      "type": "registry:ui",
+      "content": "import * as React from \"react\"\nimport { cva, type VariantProps } from \"class-variance-authority\"\nimport { cn } from \"@/lib/utils\"\nimport { Slot } from \"radix-ui\"\n\nconst buttonVariants = cva(\n  \"inline-flex shrink-0 items-center justify-center gap-2 rounded-lg text-sm font-medium whitespace-nowrap transition-all outline-none focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4\",\n  {\n    variants: {\n      variant: {\n        default: \"bg-primary text-primary-foreground hover:bg-primary/90\",\n        destructive:\n          \"bg-destructive text-white hover:bg-destructive/90 focus-visible:ring-destructive/20 dark:bg-destructive/60 dark:focus-visible:ring-destructive/40\",\n        outline:\n          \"border border-input bg-background shadow-xs hover:bg-accent hover:text-accent-foreground dark:border-input dark:bg-input/30 dark:hover:bg-input/50\",\n        secondary:\n          \"border border-border bg-secondary text-secondary-foreground hover:bg-secondary/80\",\n        ghost:\n          \"hover:bg-accent hover:text-accent-foreground dark:hover:bg-accent/50\",\n        link: \"text-primary underline underline-offset-4 hover:decoration-2\",\n      },\n      size: {\n        default: \"h-9 px-4 py-2 has-[>svg]:px-3\",\n        xs: \"h-6 gap-1 rounded-md px-2 text-xs has-[>svg]:px-1.5 [&_svg:not([class*='size-'])]:size-3\",\n        sm: \"h-8 gap-1.5 rounded-md px-3 has-[>svg]:px-2.5\",\n        lg: \"h-10 rounded-md px-6 has-[>svg]:px-4\",\n        icon: \"size-9\",\n        \"icon-xs\": \"size-6 rounded-md [&_svg:not([class*='size-'])]:size-3\",\n        \"icon-sm\": \"size-8\",\n        \"icon-lg\": \"size-10\",\n      },\n    },\n    defaultVariants: {\n      variant: \"default\",\n      size: \"default\",\n    },\n  }\n)\n\nfunction Button({\n  className,\n  variant = \"default\",\n  size = \"default\",\n  asChild = false,\n  ...props\n}: React.ComponentProps<\"button\"> &\n  VariantProps<typeof buttonVariants> & {\n    asChild?: boolean\n  }) {\n  const Comp = asChild ? Slot.Root : \"button\"\n\n  return (\n    <Comp\n      data-slot=\"button\"\n      data-variant={variant}\n      data-size={size}\n      className={cn(buttonVariants({ variant, size, className }))}\n      {...props}\n    />\n  )\n}\n\nexport { Button, buttonVariants }\n"
+    },
+    {
+      "path": "src/components/ui/button-group.tsx",
+      "target": "@ui/button-group.tsx",
+      "type": "registry:ui",
+      "content": "import * as React from \"react\"\nimport { cn } from \"@/lib/utils\"\n\nfunction ButtonGroup({ className, orientation = \"horizontal\", ...props }: React.ComponentProps<\"div\"> & { orientation?: \"horizontal\" | \"vertical\" }) {\n  return <div role=\"group\" data-slot=\"button-group\" data-orientation={orientation} className={cn(\n    \"isolate inline-flex w-fit max-w-full items-stretch [&>*]:relative [&>*:focus-visible]:z-10\",\n    orientation === \"horizontal\"\n      ? \"[&>*:not(:first-child)]:-ms-px [&>*:not(:first-child)]:rounded-s-none [&>*:not(:last-child)]:rounded-e-none\"\n      : \"flex-col [&>*:not(:first-child)]:-mt-px [&>*:not(:first-child)]:rounded-t-none [&>*:not(:last-child)]:rounded-b-none\",\n    className\n  )} {...props}/>\n}\n\nfunction ButtonGroupText({ className, ...props }: React.ComponentProps<\"span\">) {\n  return <span data-slot=\"button-group-text\" className={cn(\"inline-flex min-h-9 items-center justify-center rounded-lg border border-input bg-muted px-3 text-sm\", className)} {...props}/>\n}\n\nfunction ButtonGroupSeparator({ className, orientation = \"vertical\", ...props }: React.ComponentProps<\"span\"> & { orientation?: \"horizontal\" | \"vertical\" }) {\n  return <span aria-hidden=\"true\" data-slot=\"button-group-separator\" className={cn(\n    \"z-10 shrink-0 bg-border\",\n    orientation === \"vertical\" ? \"my-1 w-px\" : \"mx-1 h-px\",\n    className\n  )} {...props}/>\n}\n\nexport { ButtonGroup, ButtonGroupText, ButtonGroupSeparator }\n"
+    },
+    {
+      "path": "examples/example-button-groups-0/PaginationButtonsExample.tsx",
+      "target": "@components/nfunction/example-button-groups-0/PaginationButtonsExample.tsx",
+      "type": "registry:component",
+      "content": "\"use client\"\n\n/** 버튼 그룹 · 페이지 이동\n * PaginationButtonsExample.tsx는 선택한 예제 하나의 진입 파일입니다.\n * 공통 구현·공통 화면 틀·CSS·JSON이 표시되면 함께 저장하세요.\n */\n\nimport { useState } from \"react\"\nimport { ChevronLeft, ChevronRight } from \"lucide-react\"\nimport { Button } from \"@/components/ui/button\"\nimport { ButtonGroup, ButtonGroupText } from \"@/components/ui/button-group\"\nexport default function PaginationButtonsExample() {\n  const [page, setPage] = useState(1)\n  return (\n    <section className=\"mx-auto grid w-full max-w-lg gap-5 p-4\">\n      <h2 className=\"text-lg font-semibold\">{\"페이지 이동\"}</h2>\n      {\n        <>\n          <ul className=\"grid gap-2\">\n            {Array.from({ length: 4 }, (_, index) => (\n              <li\n                key={index}\n                className=\"rounded-lg border p-3\"\n              >\n                샘플 프로젝트 {(page - 1) * 4 + index + 1}\n              </li>\n            ))}\n          </ul>\n          <ButtonGroup aria-label=\"샘플 목록 페이지 이동\">\n            <Button\n              type=\"button\"\n              variant=\"outline\"\n              disabled={page === 1}\n              aria-label=\"이전 페이지\"\n              onClick={() => setPage(page - 1)}\n            >\n              <ChevronLeft aria-hidden=\"true\" />\n            </Button>\n            <ButtonGroupText aria-live=\"polite\">{page} / 3</ButtonGroupText>\n            <Button\n              type=\"button\"\n              variant=\"outline\"\n              disabled={page === 3}\n              aria-label=\"다음 페이지\"\n              onClick={() => setPage(page + 1)}\n            >\n              <ChevronRight aria-hidden=\"true\" />\n            </Button>\n          </ButtonGroup>\n        </>\n      }\n      <p className=\"text-sm text-muted-foreground\">\n        Tab으로 각 버튼에 이동합니다. 실제 데이터 변경은 호스트의 콜백에\n        연결하세요.\n      </p>\n    </section>\n  )\n}\n"
+    }
+  ]
+}
